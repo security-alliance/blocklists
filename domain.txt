@@ -98416,6 +98416,7 @@ electrum-neurai.org
 electrum-stratis.org
 electrum-tether.org
 electrum-vertcoin.org
+electrum-vtc.org
 electrum-zclassic.org
 electrumcryptocurrency.org
 electrumdesktop.org
