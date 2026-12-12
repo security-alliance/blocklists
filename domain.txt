@@ -12227,7 +12227,6 @@ metamask-connect-support.cloud-canvas.art
 cmegp.art
 conibase.art
 cynzia.art
-dao-unipeg.art
 defunks.art
 dmars.art
 docupdate.art
@@ -78631,7 +78630,6 @@ thevaults.fi
 thorchain.fi
 trustvisacard.fi
 twspendcard.fi
-vote-apyx.fi
 votes-apyx.fi
 voting-apyx.fi
 voting-ether.fi
@@ -79967,7 +79965,6 @@ io-fm.fun
 iscans-ai.fun
 itoken-pump.fun
 jacketairdrop.fun
-jailedrewards.fun
 jensenairdrop.fun
 join-embercurve.fun
 join-fwa.fun
@@ -96431,7 +96428,6 @@ cmecbot.one
 cnshiyou.one
 coinku.one
 xlayer.com-exchangeos.one
-connect-flarenetworks.one
 cryptoweb3.one
 curvefinance.one
 daadeinvite.one
@@ -98731,7 +98727,6 @@ homiestrade.org
 hoodevent.org
 hoodkus.org
 httpsitesample.org
-hub-onyx.org
 hub-yieldusd.org
 humanesocietyofsoutheasttexas.org
 humanityrecovery.org
@@ -100088,7 +100083,6 @@ vote-spectra.org
 vote-xrp.org
 votemenow.org
 votes-zama.org
-votesokx.org
 votezone.org
 voting-octra.org
 voting-works.org
@@ -115515,7 +115509,6 @@ flarefoundation-votes.xyz
 flarefoundation-voting.xyz
 flarefoundation-votings.xyz
 flarefoundation-xrp.xyz
-flarefoundations.xyz
 flarefoundations-bonus.xyz
 flarefoundations-dapp.xyz
 flarefoundations-drop.xyz
@@ -115536,6 +115529,7 @@ flarefoundations-vote.xyz
 flarefoundations-votes.xyz
 flarefoundations-voting.xyz
 flarefoundations-xrp.xyz
+vote.flarefoundations.xyz
 flaregovernance.xyz
 flaregovernance-access.xyz
 flaregovernance-airdrop.xyz

@@ -12227,7 +12227,6 @@
 ||cmegp.art^$all
 ||conibase.art^$all
 ||cynzia.art^$all
-||dao-unipeg.art^$all
 ||defunks.art^$all
 ||dmars.art^$all
 ||docupdate.art^$all
@@ -78631,7 +78630,6 @@
 ||thorchain.fi^$all
 ||trustvisacard.fi^$all
 ||twspendcard.fi^$all
-||vote-apyx.fi^$all
 ||votes-apyx.fi^$all
 ||voting-apyx.fi^$all
 ||voting-ether.fi^$all
@@ -79967,7 +79965,6 @@
 ||iscans-ai.fun^$all
 ||itoken-pump.fun^$all
 ||jacketairdrop.fun^$all
-||jailedrewards.fun^$all
 ||jensenairdrop.fun^$all
 ||join-embercurve.fun^$all
 ||join-fwa.fun^$all
@@ -96431,7 +96428,6 @@
 ||cnshiyou.one^$all
 ||coinku.one^$all
 ||xlayer.com-exchangeos.one^$all
-||connect-flarenetworks.one^$all
 ||cryptoweb3.one^$all
 ||curvefinance.one^$all
 ||daadeinvite.one^$all
@@ -98731,7 +98727,6 @@
 ||hoodevent.org^$all
 ||hoodkus.org^$all
 ||httpsitesample.org^$all
-||hub-onyx.org^$all
 ||hub-yieldusd.org^$all
 ||humanesocietyofsoutheasttexas.org^$all
 ||humanityrecovery.org^$all
@@ -100088,7 +100083,6 @@
 ||vote-xrp.org^$all
 ||votemenow.org^$all
 ||votes-zama.org^$all
-||votesokx.org^$all
 ||votezone.org^$all
 ||voting-octra.org^$all
 ||voting-works.org^$all
@@ -115515,7 +115509,6 @@
 ||flarefoundation-voting.xyz^$all
 ||flarefoundation-votings.xyz^$all
 ||flarefoundation-xrp.xyz^$all
-||flarefoundations.xyz^$all
 ||flarefoundations-bonus.xyz^$all
 ||flarefoundations-dapp.xyz^$all
 ||flarefoundations-drop.xyz^$all
@@ -115536,6 +115529,7 @@
 ||flarefoundations-votes.xyz^$all
 ||flarefoundations-voting.xyz^$all
 ||flarefoundations-xrp.xyz^$all
+||vote.flarefoundations.xyz^$all
 ||flaregovernance.xyz^$all
 ||flaregovernance-access.xyz^$all
 ||flaregovernance-airdrop.xyz^$all
