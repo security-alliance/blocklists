@@ -49801,7 +49801,6 @@ drift-trdae.wixstudio.com
 dydaaxio.wixstudio.com
 dydx-apps.wixstudio.com
 dydx-io-swap.wixstudio.com
-dydx-trading.wixstudio.com
 dydxswap-home.wixstudio.com
 dydxx-logon.wixstudio.com
 dydxxac.wixstudio.com
@@ -51657,7 +51656,6 @@ pavel5352.wixstudio.com
 paybice.wixstudio.com
 paybiescdn.wixstudio.com
 payibis.wixstudio.com
-perfomens-dydxcdn.wixstudio.com
 perform-bitbuy-ca.wixstudio.com
 performmetamskcdn.wixstudio.com
 performs-monpayapps.wixstudio.com
