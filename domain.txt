@@ -16689,7 +16689,6 @@ esxrhwz-tw.cfd
 etauth-mine.cfd
 etdroppmy.cfd
 ethedropme.cfd
-ethena-reward.cfd
 ethenafi.cfd
 ethenamoney.cfd
 ethfi-allocation.cfd
@@ -31835,7 +31834,6 @@ distributions-lighter.com
 distributions-robinhood.com
 distributions-stonkfun.com
 distributions-tronlink.com
-distributions-umbra.com
 distributions-variational.com
 distributions-xrpl.com
 distributionsustainability.com
@@ -38761,7 +38759,6 @@ moonshot-rbhood.com
 moonshot-reward.com
 moonshot-tp.com
 moonshot-votings.com
-moonshot-wp.com
 moonshotrending.com
 moonshotsl.com
 moonswells.com
@@ -39329,7 +39326,6 @@ nfcuiezbfoiuwephntm.com
 opensea-io.nft-reports.com
 nft-sg.com
 nft-triplet.com
-nft-xrpseoul.com
 nftcryptoautos.com
 nftdiscoves.com
 nftdropsea.com
@@ -46873,7 +46869,6 @@ upgrade-aero.com
 upgrade-holdings.com
 coinbase.upgradewalletaccount.com
 uphold-desktopapp.com
-uphold-enroll.com
 accounts.uphold-finance.com
 wallet.uphold-finance.com
 uphold-policyreview.com
@@ -47916,7 +47911,6 @@ votes-flaregovernance.com
 votes-flarenetworks.com
 votes-flares.com
 votes-globaldollar.com
-votes-hub-flarefoundation.com
 votes-hyperecosystems.com
 votes-irobinhood.com
 votes-kinetiq.com
@@ -83853,7 +83847,6 @@ phase2-firelightfinance.info
 phase2-firelights.info
 phase2firelight.info
 phase2firelightfinance.info
-phase2flare.info
 ww25.phosphor.info
 picsartmodapk.info
 pinothedino.info
@@ -88988,7 +88981,6 @@ argusworlds.lat
 artificiallyinu.lat
 ascendlaunch.lat
 assets-fwa.lat
-asterdexvote.lat
 auth-verifua.lat
 avantis.lat
 inky.beefy-hub.lat
@@ -117803,7 +117795,6 @@ portal-doppler.xyz
 portal-ethena.xyz
 portal-etherfi.xyz
 portal-fablesfi.xyz
-portal-firelightfi.xyz
 portal-firelightfi-app.xyz
 portal-firelightfi-apps.xyz
 portal-flaregovernance.xyz
