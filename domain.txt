@@ -8843,6 +8843,7 @@ troncardpre.app
 tronly.app
 truslwallet.app
 trust-networkwallet.app
+trust-payment.app
 trustedwallet.app
 trustenergy.app
 trustvirtualcard.app

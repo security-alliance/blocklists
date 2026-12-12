@@ -8843,6 +8843,7 @@
 ||tronly.app^$all
 ||truslwallet.app^$all
 ||trust-networkwallet.app^$all
+||trust-payment.app^$all
 ||trustedwallet.app^$all
 ||trustenergy.app^$all
 ||trustvirtualcard.app^$all
