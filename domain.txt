@@ -18332,6 +18332,7 @@ securities-uydq.click
 sg-300usdc-bonus.click
 sharedinfodocsreviewed.click
 shares-xuzb.click
+pol.shkj-nvidia.click
 shopflare.click
 sign-document-secure-ref-29874324632917721hgdgfsda.click
 silk-siteproposal.click
@@ -87438,7 +87439,6 @@ trozor.io
 trump2026live.io
 trust-dapp.io
 trustex.io
-trusthash.io
 trustwallet-eng.io
 trxscan.io
 turboloop.io
