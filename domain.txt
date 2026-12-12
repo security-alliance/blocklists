@@ -119990,7 +119990,6 @@ treasury-nado.xyz
 treasury-nativemarkets.xyz
 treasury-netnet.xyz
 treasury-pendle.xyz
-treasury-pool-plasma.xyz
 treasury-rewards-nado.xyz
 treasury-riverinc.xyz
 treasury-umbra.xyz
