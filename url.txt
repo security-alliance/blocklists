@@ -2433,7 +2433,6 @@ https://sites.google.com/view/info-base-extension/home
 https://sites.google.com/view/info-metamask-docs/home
 https://sites.google.com/view/install-base-extension/home
 https://sites.google.com/view/install-metamask-cdn/home
-https://sites.google.com/view/install-metmask-en/home
 https://sites.google.com/view/install-metmask-eng/home
 https://sites.google.com/view/install-metomask/home
 https://sites.google.com/view/instant247
