@@ -38758,7 +38758,6 @@ moonshot-boost.com
 moonshot-rbhd.com
 moonshot-rbhood.com
 moonshot-reward.com
-moonshot-tp.com
 moonshot-votings.com
 moonshotrending.com
 moonshotsl.com
@@ -120532,7 +120531,6 @@ votemantle.xyz
 votes-3jane.xyz
 votes-aero.xyz
 votes-aerodromefinance.xyz
-votes-apyx.xyz
 votes-apyxfi.xyz
 votes-arbitrum.xyz
 votes-avalanche.xyz
