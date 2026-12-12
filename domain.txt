@@ -116635,6 +116635,7 @@ jumperi.xyz
 jumperofficial.xyz
 jumperreward.xyz
 jumperrewards.xyz
+jumpersi.xyz
 jumpert.xyz
 jumpertoken.xyz
 jumpertokens.xyz
