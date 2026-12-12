@@ -1760,6 +1760,7 @@ phantomm.lovable.app
 poly-market.lovable.app
 polychecker.lovable.app
 polymarkat.lovable.app
+polypolymarkets.lovable.app
 secure-wallet-point.lovable.app
 solana-trail-blazer-tool.lovable.app
 solanawallettracker.lovable.app
