@@ -98834,7 +98834,6 @@ jup-portal.org
 jup-swap.org
 jupag.org
 jupdex.org
-jupilerexchange.org
 jupiter-foundation.org
 jupwallet.org
 just-lend.org
