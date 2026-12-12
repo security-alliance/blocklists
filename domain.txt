@@ -82596,7 +82596,6 @@ vote-curvefi.icu
 vote-elysium.icu
 vote-fables.icu
 vote-fablesfi.icu
-vote-fiarenetwork.icu
 vote-floatlaunch.icu
 vote-flock.icu
 vote-fluidio.icu
