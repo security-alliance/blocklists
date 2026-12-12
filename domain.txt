@@ -50123,7 +50123,6 @@ extension-base-hub.wixstudio.com
 extension-baseapps.wixstudio.com
 extension-coiinbze.wixstudio.com
 extension-coinblaze.wixstudio.com
-extension-coinbzze.wixstudio.com
 extension-gettrrust.wixstudio.com
 extension-hub.wixstudio.com
 extension-hub-ext.wixstudio.com
