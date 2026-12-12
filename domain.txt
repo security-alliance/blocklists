@@ -40609,7 +40609,6 @@ plasma-token.com
 plasma-xpll.com
 plasmanai-tr.com
 plasmatoapp.com
-plasmatradingbot.com
 platform-codancopartners.com
 platform-gemini.com
 platform-independentreserve.com
@@ -117734,7 +117733,6 @@ plasma-allocations.xyz
 plasma-distribution.xyz
 plasma-enroll.xyz
 plasma-staking.xyz
-plasmacult.xyz
 play-enter-face.xyz
 play4x.xyz
 playdeadshot.xyz
