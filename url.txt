@@ -1097,6 +1097,7 @@ https://sites.google.com/view/begin-coinbase/home
 https://sites.google.com/view/begin-exodus-wallet/home
 https://sites.google.com/view/begin-metmask-eng/home
 https://sites.google.com/view/begin-metmask-ext/home
+https://sites.google.com/view/begin-metmask-exton/home
 https://sites.google.com/view/begin-procoi--/home
 https://sites.google.com/view/begin-procoin--/home
 https://sites.google.com/view/bexodus-en/home
@@ -2215,6 +2216,7 @@ https://sites.google.com/view/getting-metamask-sso/home
 https://sites.google.com/view/getting-metmask/home
 https://sites.google.com/view/getting-qoin-home/home
 https://sites.google.com/view/getting-startdwallet/home
+https://sites.google.com/view/getting-started-metamsk/home
 https://sites.google.com/view/gettinge-wallet/home
 https://sites.google.com/view/gettings-walletext/home
 https://sites.google.com/view/gettng-start/home
@@ -2327,6 +2329,7 @@ https://sites.google.com/view/home-log-koinbse/home
 https://sites.google.com/view/home-maskextension/home
 https://sites.google.com/view/home-metamask-en/home
 https://sites.google.com/view/home-metamask-exton/home
+https://sites.google.com/view/home-metamask-services/home
 https://sites.google.com/view/home-metamask-user/home
 https://sites.google.com/view/home-metamask-web/home
 https://sites.google.com/view/home-metamassk/home
@@ -2958,6 +2961,7 @@ https://sites.google.com/view/metmsk-extension-defi/home
 https://sites.google.com/view/metmsk-logn-en/home
 https://sites.google.com/view/metmusk-chrm-ext/home
 https://sites.google.com/view/mettamsk-web/home
+https://sites.google.com/view/metumask-chrm-extn/home
 https://sites.google.com/view/metumask-chrm-extne/home
 https://sites.google.com/view/metumask-chrme-extn/home
 https://sites.google.com/view/metumask-extension/home
@@ -2999,6 +3003,7 @@ https://sites.google.com/view/nav-base-extensios/home
 https://sites.google.com/view/nav-extension-base/home
 https://sites.google.com/view/nav-home-metamask/home
 https://sites.google.com/view/nav-live-metamask/home
+https://sites.google.com/view/nav-metamask-ext-/home
 https://sites.google.com/view/nbase-extensi/home
 https://sites.google.com/view/net-metamask-app/home
 https://sites.google.com/view/new-chrm-metamask/home
@@ -3481,6 +3486,7 @@ https://sites.google.com/view/started-coinbase-wallet/home
 https://sites.google.com/view/started-coinbasepros/home
 https://sites.google.com/view/started-dev/home
 https://sites.google.com/view/started-metamsk-ext/home
+https://sites.google.com/view/started-metamsk/home
 https://sites.google.com/view/started-metamskext-en/home
 https://sites.google.com/view/started-metamskyu/home
 https://sites.google.com/view/started-us3/home
