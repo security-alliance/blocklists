@@ -10881,7 +10881,6 @@ phantomguard.vercel.app
 phantomm.vercel.app
 photon-trading.vercel.app
 pixel-bridge-node.vercel.app
-plasmacult.vercel.app
 pls-bridge-status.vercel.app
 plume-community-vote-en9963.vercel.app
 pnoylv-6cd3wqwn.vercel.app
