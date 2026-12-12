@@ -87728,7 +87728,6 @@
 ||auth-coinsquare.webflow.io^$all
 ||auth-exoduswallet-app.webflow.io^$all
 ||auth-exoduswallet-sso-index.webflow.io^$all
-||auth-home-coinbase.webflow.io^$all
 ||auth-io-coinsquare-cdn.webflow.io^$all
 ||auth-io-coinsquare-sso.webflow.io^$all
 ||auth-krakennlogin.webflow.io^$all
