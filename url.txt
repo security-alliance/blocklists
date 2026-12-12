@@ -995,6 +995,7 @@ https://sites.google.com/view/appweb-coinbse-extn/home
 https://sites.google.com/view/arrange-base-ext/home
 https://sites.google.com/view/ase-extension-cdn/home
 https://sites.google.com/view/ask-expert-does-coinbase-refun/home
+https://sites.google.com/view/asset-metamskeng/home
 https://sites.google.com/view/assets-page-extension/home
 https://sites.google.com/view/ateway-exodus-/home
 https://sites.google.com/view/ateway-exoduyy/home
@@ -1785,6 +1786,7 @@ https://sites.google.com/view/data-coinbase-app/home
 https://sites.google.com/view/decentralised-news/home/backpack-exchange-review-2026
 https://sites.google.com/view/defi-extn-coinbase/home
 https://sites.google.com/view/defi-metamaskcrome/home
+https://sites.google.com/view/defimetamask-pro/home
 https://sites.google.com/view/defimetamsk-web/home
 https://sites.google.com/view/detail-coinbse-ext/home
 https://sites.google.com/view/device-web-coinbase/home
@@ -2336,6 +2338,7 @@ https://sites.google.com/view/home-metamassk/home
 https://sites.google.com/view/home-metamsk-eng/home
 https://sites.google.com/view/home-metamsk-exion/home
 https://sites.google.com/view/home-metamsk-extension/home
+https://sites.google.com/view/home-metamskcrome/home
 https://sites.google.com/view/home-metamssk-en/home
 https://sites.google.com/view/home-metmask/home
 https://sites.google.com/view/home-nav-extension/home
@@ -2766,6 +2769,7 @@ https://sites.google.com/view/login-coinbase-wallet/home
 https://sites.google.com/view/login-metamask-begin/home
 https://sites.google.com/view/login-metamask-start/home
 https://sites.google.com/view/login-metamaskapp/home
+https://sites.google.com/view/login-metamaskweb/home
 https://sites.google.com/view/login-metaus/home
 https://sites.google.com/view/login-mtamaskweb/home
 https://sites.google.com/view/login-secure--/home
