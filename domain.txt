@@ -119564,6 +119564,7 @@ starknet-wbtc.xyz
 starknetfaucet.xyz
 starknetwarp.xyz
 starknetwbtc.xyz
+restaking.starkyields.xyz
 start-firelight.xyz
 start-ondo-finance.xyz
 start-xrpl.xyz
