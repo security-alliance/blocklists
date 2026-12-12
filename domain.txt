@@ -54789,6 +54789,7 @@ oskarkregar.dev
 027a-67ae-colnbase-listings.pages.dev
 0280-67ae-colnbase-listings.pages.dev
 02d1-482c-coinbase-listing.pages.dev
+03a2-9537-coinbase-listing-evm.pages.dev
 03bb-2a80-colnbase-listings.pages.dev
 03bc-colnbase-listings-4f65.pages.dev
 03e4-4c29-5133-c0inbase-list.pages.dev
@@ -54848,6 +54849,7 @@ oskarkregar.dev
 1-0xfluid.pages.dev
 1-6k3.pages.dev
 1-aave-allocations.pages.dev
+1-advent-firelightfi.pages.dev
 1-aero.pages.dev
 1-aeroeco.pages.dev
 1-aerogovernance.pages.dev
@@ -66038,6 +66040,7 @@ pr-7831.1inch-io-app.pages.dev
 7b7f-coinbase-listing-677f.pages.dev
 7b8c-482c-coinbase-listing.pages.dev
 7bc2-482c-coinbase-listing.pages.dev
+7c24-7cca-coinbase-listing-solana.pages.dev
 7c34-482c-coinbase-listing.pages.dev
 7c42-4c29-5133-c0inbase-list.pages.dev
 7c66-482c-coinbase-listing.pages.dev
@@ -108192,6 +108195,7 @@ adjn.top
 adkkkk789.top
 adobedocument-access.top
 adux03a.top
+advent-firelightfi.top
 aero-upgrade.top
 aeroecosystem.top
 aerohub-upgrade.top
