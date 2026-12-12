@@ -17338,7 +17338,6 @@ solspin.cfd
 solstice.cfd
 solvfinance.cfd
 solwheel.cfd
-soneiumvote-reward.cfd
 soneuim-votes.cfd
 spark-staking.cfd
 sparkdex-ecosystem.cfd
@@ -38745,7 +38744,6 @@ moonswells.com
 moonvoteshot.com
 moonwell-app.com
 mooonpays.com
-mooonshots-trenings.com
 mophro.com
 morawex.com
 more-ledger.com
@@ -47495,7 +47493,6 @@ vavada-casi-no.com
 vavada-casino-officiall.com
 vaxocas.com
 vazowin.com
-vb-moonshot.com
 vbfgghg.com
 vbt-flow.vbt-playground.com
 vbucksis.com
@@ -81151,6 +81148,7 @@ accumulate.icu
 adminreviewfile.icu
 adobepage614.icu
 advent-calendar-firelight.icu
+advent-calendar-flare.icu
 advent-event-firelight.icu
 advent-firelight.icu
 advent-firelightfi.icu
