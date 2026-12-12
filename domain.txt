@@ -36923,7 +36923,6 @@ kraken-309502.com
 kraken-assets.com
 kraken-auth.com
 kraken-auth-verification.com
-kraken-c.com
 kraken-cases.com
 captcha.kraken-cc.com
 kraken-coins.com
