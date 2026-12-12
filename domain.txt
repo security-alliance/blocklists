@@ -47117,6 +47117,7 @@ us30-invitation.com
 us30webzoom.com
 us31web-zoom.com
 us40webzoom.com
+us50webzoom.com
 us8-zoom.com
 us86wkk.com
 us87nxx.com
@@ -62879,6 +62880,7 @@ pr-7831.1inch-io-app.pages.dev
 429-curvefi.pages.dev
 429-reallocate-flare.pages.dev
 42a8-colnbase-listings-4f65.pages.dev
+42c7-1c3e-coinbase-listing-solana.pages.dev
 42de-c319-colnbase-listings.pages.dev
 43-0xfluid.pages.dev
 43-aero.pages.dev
@@ -95898,6 +95900,7 @@ zionexcn.net
 zkdarkpool.net
 zkqyyq5412-15zrm.net
 zollabevtex.net
+zoom-software.net
 zoom-us.net
 zoomappupdate.net
 zoomupdate.net
@@ -111544,6 +111547,7 @@ us36zoom.us
 us37webzoom.us
 us37zoom.us
 us38webzoom.us
+us38zoom.us
 us39webzoom.us
 us39zoom.us
 us40webzoom.us
