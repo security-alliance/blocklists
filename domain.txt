@@ -14588,7 +14588,6 @@ services-notification-authentication-session-security.cam
 shelby.cam
 skyeco.cam
 staderlabs.cam
-streamyard.cam
 su-shiswaporguides.cam
 synfutures.cam
 teams-live.cam
@@ -36653,7 +36652,6 @@ kaegox.com
 kaehax.com
 kaenox.com
 kaezax.com
-kafka-streamyard.com
 kafshi.com
 kagerex.com
 kagewex.com
@@ -89728,7 +89726,6 @@ stakodefi.link
 stakoex.link
 stakovip.link
 status-tryst.link
-streamyard.link
 teams-meeting.link
 teamsync.link
 tornadomix.link
@@ -91646,7 +91643,6 @@ stonkfun-migrate.live
 strat-suite.live
 stream-pumpfun.live
 streamerspool.live
-streamyard-meet.live
 strikebet.live
 strk-migration.live
 strknetfaucet.live
