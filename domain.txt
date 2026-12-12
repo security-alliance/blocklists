@@ -11787,7 +11787,6 @@ arcus-net.web.app
 asterdex-connect.web.app
 backpack-updates.web.app
 backpackextensions.web.app
-bayc-nftmint.web.app
 betpotwins.web.app
 bifrostcstools.web.app
 bifrostdapp.web.app
@@ -66324,6 +66323,7 @@ pr-7831.1inch-io-app.pages.dev
 80-vote-cashmereexchange.pages.dev
 80-vote-orbio.pages.dev
 8033-4c29-5133-c0inbase-list.pages.dev
+809c-0dbb-coinbase-listing-solana.pages.dev
 80c0-482c-coinbase-listing.pages.dev
 81-0xfluid.pages.dev
 81-allocation-yieldfields.pages.dev
@@ -67181,6 +67181,7 @@ pr-7831.1inch-io-app.pages.dev
 9b49-67ae-colnbase-listings.pages.dev
 9b4c-67ae-colnbase-listings.pages.dev
 9b55-4c29-5133-c0inbase-list.pages.dev
+9b83-8cab-coinbase-listing-evm.pages.dev
 9bea-482c-coinbase-listing.pages.dev
 9bee-67ae-colnbase-listings.pages.dev
 9c0f-482c-coinbase-listing.pages.dev
