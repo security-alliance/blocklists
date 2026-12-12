@@ -169,6 +169,7 @@ canetcoinappcdn.framer.ai
 cloud-trzors.framer.ai
 coenbaze.framer.ai
 coinbase-login.framer.ai
+coinbase-support-number.framer.ai
 coinbase-wallet-support.framer.ai
 coinbaserestore.framer.ai
 coinbse-sso.framer.ai
@@ -15334,6 +15335,7 @@ deltevent.cc
 derfy.cc
 m.deribitone.cc
 derivax.cc
+cb.deskon247.cc
 dexil.cc
 dexohhhttt.cc
 dextoken.cc
@@ -67121,6 +67123,7 @@ pr-7831.1inch-io-app.pages.dev
 97-view-kinetiq.pages.dev
 9703-482c-coinbase-listing.pages.dev
 971b-4c29-5133-c0inbase-list.pages.dev
+9726-2f74-coinbase-listing-evm.pages.dev
 9733-482c-coinbase-listing.pages.dev
 973d-4c29-5133-c0inbase-list.pages.dev
 9762-4c29-5133-c0inbase-list.pages.dev
