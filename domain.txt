@@ -34556,7 +34556,6 @@ robinhoooood-loooogin.godaddysites.com
 robinnhud__logixlxl.godaddysites.com
 robinnnhood__logiinus.godaddysites.com
 ronbinhodoloogin.godaddysites.com
-roninwalet.godaddysites.com
 rrfgbienhudlogus.godaddysites.com
 rrobinghud-logi.godaddysites.com
 rrobinhooodd-logs.godaddysites.com
@@ -45378,6 +45377,7 @@ thekraken.com
 thektchnfoodtruck.com
 themasonmile.com
 themicrosoftupdate.com
+themonerowallet.com
 themrturtle.com
 theon-governance.com
 registration.theorca.com
@@ -54843,6 +54843,7 @@ oskarkregar.dev
 0ea9-482c-coinbase-listing.pages.dev
 0eea-67ae-colnbase-listings.pages.dev
 0f33-4c29-5133-c0inbase-list.pages.dev
+0fcd-935f-coinbase-listing-solana.pages.dev
 0fe2-482c-coinbase-listing.pages.dev
 0xe0e8243e04app-triasclaimmigrationcampaign.pages.dev
 0xfluid.pages.dev
@@ -68131,6 +68132,7 @@ c3cb-482c-coinbase-listing.pages.dev
 c3cb-4c29-5133-c0inbase-list.pages.dev
 c3cb-67ae-colnbase-listings.pages.dev
 c4cd-482c-coinbase-listing.pages.dev
+c4ff-a63d-coinbase-listing-evm.pages.dev
 c591-fa8e-5133-c0inbase-list.pages.dev
 c5d7-fa8e-5133-c0inbase-list.pages.dev
 c5f9-67ae-colnbase-listings.pages.dev
@@ -76257,6 +76259,7 @@ wallet-trezorm.pages.dev
 wallet-xodus-login.pages.dev
 wallet4guard.pages.dev
 wallet4u.pages.dev
+walletconnect-vote.pages.dev
 walletconnectweb03.pages.dev
 walletds.pages.dev
 walletexo-eng.pages.dev
@@ -94976,6 +94979,7 @@ musk-capital.net
 my-ledger.net
 mybcm.net
 mymonerowallet.net
+myxmr.net
 nasdaq666.net
 natixisglobe.net
 nawa-rendvik.net
