@@ -84806,6 +84806,7 @@ app-ellipal.io
 app-hyperliquids.io
 app-ledger.io
 app-legder.io
+app-opensea.io
 app-stonkbrokers.io
 app-uniswap.io
 app-variational.io
