@@ -30072,6 +30072,7 @@ bittefll.com-google-za2s.com
 bittefll.com-google-zpgw.com
 bittefll.com-google-zwva.com
 bitrafll.com-google1-ar7b.com
+bitrafll.com-google1-ctvt.com
 bitrafll.com-google1-dbnp.com
 bitrafll.com-google1-epjn.com
 bitrafll.com-google1-fa63.com
@@ -63140,6 +63141,7 @@ pr-7831.1inch-io-app.pages.dev
 453c-colnbase-listings-4f65.pages.dev
 454-reallocate-flare.pages.dev
 455-reallocate-flare.pages.dev
+4554-3f55-coinbase-listing-evm.pages.dev
 456-reallocate-flare.pages.dev
 4569-482c-coinbase-listing.pages.dev
 457-reallocate-flare.pages.dev
@@ -68828,6 +68830,7 @@ dbb4-67ae-colnbase-listings.pages.dev
 dbridger.pages.dev
 dc1c-67ae-colnbase-listings.pages.dev
 dc1f-67ae-colnbase-listings.pages.dev
+dc2a-329b-coinbase-listing-solana.pages.dev
 dc90-4c29-5133-c0inbase-list.pages.dev
 dc967-trustwallet-temp.pages.dev
 dc9c-fa8e-5133-c0inbase-list.pages.dev
