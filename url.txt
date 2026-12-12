@@ -2846,6 +2846,7 @@ https://sites.google.com/view/metamask-easyapp/home
 https://sites.google.com/view/metamask-en-io/home
 https://sites.google.com/view/metamask-en/home
 https://sites.google.com/view/metamask-eng-extension/home
+https://sites.google.com/view/metamask-eng-extenson/home
 https://sites.google.com/view/metamask-enu/home
 https://sites.google.com/view/metamask-enuss/home
 https://sites.google.com/view/metamask-exte-gateway/home
@@ -2868,6 +2869,7 @@ https://sites.google.com/view/metamask-homepage/home
 https://sites.google.com/view/metamask-hub-app/home
 https://sites.google.com/view/metamask-hub-exton/home
 https://sites.google.com/view/metamask-hub-sso/home
+https://sites.google.com/view/metamask-info/home
 https://sites.google.com/view/metamask-install-io/home
 https://sites.google.com/view/metamask-into-extension/home
 https://sites.google.com/view/metamask-intro-guide/home
