@@ -70143,6 +70143,7 @@ flare-network-remote-dapps.pages.dev
 flare-qu.pages.dev
 flare-support-qu.pages.dev
 flare-testing-checknow.pages.dev
+flare-vote.pages.dev
 flare-votehub.pages.dev
 flare-votehub66.pages.dev
 flare-votehubpage.pages.dev
