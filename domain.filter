@@ -75969,6 +75969,7 @@
 ||vote-concrete.pages.dev^$all
 ||vote-concretexyz.pages.dev^$all
 ||vote-cow-fi.pages.dev^$all
+||vote-ecohub.pages.dev^$all
 ||vote-fables.pages.dev^$all
 ||vote-fablesfi.pages.dev^$all
 ||vote-fluidio.pages.dev^$all
@@ -104269,6 +104270,7 @@
 ||qmint.sbs^$all
 ||qpairs.sbs^$all
 ||11ama.qsigns.sbs^$all
+||dfllrna.qsigns.sbs^$all
 ||quick-eth.sbs^$all
 ||quick-exchange.sbs^$all
 ||quickmeetinglink.sbs^$all
