@@ -50373,7 +50373,6 @@ home-ettore-io.wixstudio.com
 home-exdus.wixstudio.com
 home-exoduspage.wixstudio.com
 home-extnsions-base.wixstudio.com
-home-extnson-coinbes.wixstudio.com
 home-guarda.wixstudio.com
 home-io-metmask.wixstudio.com
 home-io-rabbyapps.wixstudio.com
