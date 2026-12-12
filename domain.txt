@@ -8591,7 +8591,6 @@ solmobile.app
 solomonslab.app
 solroll.app
 solspn.app
-solstorm.app
 solsw.app
 solweb.app
 solwin.app
