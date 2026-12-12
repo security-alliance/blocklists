@@ -52388,7 +52388,6 @@ view-metmaskextnsion.wixstudio.com
 view-metmaskscdn.wixstudio.com
 view-metmaskus.wixstudio.com
 view-mettamskapp.wixstudio.com
-view-moanpey.wixstudio.com
 view-moonpey-cd.wixstudio.com
 view-ndaxx-ca.wixstudio.com
 view-qucoin.wixstudio.com
