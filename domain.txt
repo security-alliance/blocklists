@@ -30079,6 +30079,7 @@ bitrafll.com-google1-epjn.com
 bitrafll.com-google1-fa63.com
 bitrafll.com-google1-hk6o.com
 bitrafll.com-google1-ja86.com
+bitrafll.com-google1-jfus.com
 bitrafll.com-google1-jod3.com
 bitrafll.com-google1-l7jh.com
 bitrafll.com-google1-n925.com
@@ -58400,6 +58401,7 @@ pr-7831.1inch-io-app.pages.dev
 1walletconnect.pages.dev
 2-0xfluid.pages.dev
 2-aave-allocations.pages.dev
+2-advent-firelightfi.pages.dev
 2-aeroeco.pages.dev
 2-aerogovernance.pages.dev
 2-aeroxyz-3eu.pages.dev
