@@ -70116,6 +70116,7 @@ firelight-finance.pages.dev
 firelight-phase2.pages.dev
 firelight-votedate.pages.dev
 firelight-votehub.pages.dev
+firelight-votes.pages.dev
 firelightensodisjsahsa.pages.dev
 firelightfi.pages.dev
 firelightfi-advent-calendar.pages.dev
