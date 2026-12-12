@@ -114560,7 +114560,7 @@ dapp-flare.xyz
 dapp-flarefn.xyz
 dapp-flarefoundation.xyz
 dapp-flarefoundations.xyz
-dapp-flarenetwork.xyz
+vote.dapp-flarenetwork.xyz
 dapp-flarenetworks.xyz
 dapp-flr.xyz
 dapp-flt.xyz
