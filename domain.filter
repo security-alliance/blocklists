@@ -9220,6 +9220,7 @@
 ||web-ledger-io-start-cdn-en-us.typedream.app^$all
 ||web-login-trezors-en-us.typedream.app^$all
 ||web-metamsk-en-gb.typedream.app^$all
+||web-moteakamsk-cd-cdn.typedream.app^$all
 ||web-overview-en-trezor.typedream.app^$all
 ||web-robimhood--com-authd.typedream.app^$all
 ||web-robimhood-l-auths.typedream.app^$all
@@ -9259,6 +9260,7 @@
 ||welcome-ledgeer-com-ed.typedream.app^$all
 ||welcome-ledger-statr.typedream.app^$all
 ||welcome-metamaskhelps-web.typedream.app^$all
+||welcome-metmsk-cd-cdn.typedream.app^$all
 ||welcome-robimhood-helpauthd.typedream.app^$all
 ||welcome-startio-trezu.typedream.app^$all
 ||welcome-suite-en-trezro_cdn.typedream.app^$all
@@ -83427,6 +83429,7 @@
 ||ghostmix.io^$all
 ||gift-blosk.io^$all
 ||1inch-wallet.gitbook.io^$all
+||99cryptobridge.gitbook.io^$all
 ||accontprcoinbaselogin.gitbook.io^$all
 ||accountrobinhooddloginen.gitbook.io^$all
 ||acountloginrobinhood.gitbook.io^$all
