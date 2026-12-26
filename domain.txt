@@ -33867,6 +33867,7 @@ signmeta_mask_in.godaddysites.com
 site-58174mvsw.godaddysites.com
 site-5uyptb0cc.godaddysites.com
 site-8qtpcfx06.godaddysites.com
+site-98jsqraml.godaddysites.com
 site-a3wgduxz6.godaddysites.com
 site-b03c1f17a.godaddysites.com
 site-dqimx3uyv.godaddysites.com
@@ -74899,6 +74900,7 @@ wallet-trezore.pages.dev
 wallet-xodus-login.pages.dev
 wallet4guard.pages.dev
 wallet4u.pages.dev
+walletauditor.pages.dev
 walletconnect-vote.pages.dev
 walletconnectweb03.pages.dev
 walletds.pages.dev
