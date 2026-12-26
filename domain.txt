@@ -66668,6 +66668,7 @@ arb-map-governance.pages.dev
 arb-rewards.pages.dev
 arb-vote.pages.dev
 arb-votehub.pages.dev
+arbfoundationhub.pages.dev
 arbitriumdates-vote.pages.dev
 arbitrmnscan.pages.dev
 arbitrum-dates-voteproposal.pages.dev
