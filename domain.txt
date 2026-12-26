@@ -77604,7 +77604,6 @@ rea.finance
 readywallet.finance
 reallocate-firelight.finance
 reallocation-theindex.finance
-reallocations-solstice.finance
 reallocations-theindex.finance
 redemption-mainstreet.finance
 refund-mainstreet.finance
@@ -113312,7 +113311,6 @@ jito-rewards.xyz
 jito-staking.xyz
 jitogovernance.xyz
 jiumper.xyz
-jiuweihu.xyz
 jmper.xyz
 join-3jane.xyz
 join-ascendlaunch.xyz
