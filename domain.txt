@@ -8077,7 +8077,6 @@ rabbyweb.app
 rabbyx.app
 aaffafa-production.up.railway.app
 acesoria-app-production.up.railway.app
-aitrader-repo.up.railway.app
 crediiiuuubiiapp-vrf-2023.up.railway.app
 crediubii-vrf-slctd-1012-production.up.railway.app
 ffffdttt-production.up.railway.app
@@ -93400,7 +93399,6 @@ solaynka.net
 soleilcapitence.net
 solstice-finance.net
 solstice-network.net
-cloud.solsticestaking.net
 solteca.net
 sovryn.net
 spaceoai.net
