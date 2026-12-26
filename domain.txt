@@ -18088,6 +18088,7 @@ zoommmeeetiing.click
 zoomtop.click
 zorex-bonusvault.click
 zorex-cashreward.click
+exoduswallet.10web.cloud
 x-trustwallet.10web.cloud
 3jane.cloud
 885232.cloud
@@ -20386,6 +20387,7 @@ coinbas.org.cn
 coinbas1v.org.cn
 coinbasguanwgzwenban.org.cn
 crystaldiskmark.org.cn
+exodus.org.cn
 food-safety.org.cn
 furmark.org.cn
 gpu-z.org.cn
