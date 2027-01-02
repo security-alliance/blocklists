@@ -20641,7 +20641,6 @@ ub1hij.15688mic.com
 174029-crypto.com
 174362-crypto.com
 174803coinbase.com
-175103coinbase.com
 175329-crypto.com
 175362-crypto.com
 175831-crypto.com
@@ -23317,7 +23316,6 @@ activity-coinbase.com
 activity-trezor.com
 activity-x.com
 activityid-kraken.com
-activitylog-kraken.com
 actuallyapanda.com
 ad-3482929-ledger.com
 ad-kalshi.com
@@ -30596,7 +30594,6 @@ druidwin.com
 drwedx.com
 drwglobal.com
 login.drwtrade.com
-dscea-coinbase.com
 dsloot.com
 accounts.poseidon.dsnindonesia.com
 dsuaduws.com
@@ -99488,7 +99485,6 @@ papertrade.sbs
 papertrade-hub.sbs
 papertrade-register.sbs
 papertrading.sbs
-paytrustwallet.sbs
 pdfonline.sbs
 pendlcfinances.sbs
 pendlesfi.sbs
@@ -100210,7 +100206,6 @@ galaxyworld4u.shop
 gambl.shop
 getrewardfree.shop
 giftnowindia.shop
-glbal-exchangeuae.shop
 globallogistics.shop
 globebfa.shop
 gmbeee.shop
@@ -108000,7 +107995,6 @@ sessionconnect.world
 shorten.world
 simnow.world
 simsg.world
-skyexchange.world
 smartwork.world
 solamoon.world
 solflow.world
@@ -112292,7 +112286,6 @@ pancake-swapping.xyz
 pancakei-swaps.xyz
 pancakeswap-claim.xyz
 pancakeswaper.xyz
-pancakeswapsfinance.xyz
 pancakeswitch.xyz
 pancakeswps.xyz
 pancakewin.xyz
