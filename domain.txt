@@ -13822,7 +13822,6 @@ etherzo.cc
 ethv2.cc
 ethv3.cc
 axgj.eu.cc
-meownote.beme.eu.cc
 binance.eu.cc
 bitfinex00.eu.cc
 bitget.eu.cc
