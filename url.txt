@@ -3984,7 +3984,6 @@ https://sites.google.com/view/explore-metmask-chrm/home
 https://sites.google.com/view/explore-web-coinbase/home
 https://sites.google.com/view/ext-metaamsk--apps
 https://sites.google.com/view/ext-metaamsk--apps/home
-https://sites.google.com/view/ext-mtamask/home
 https://sites.google.com/view/ext-open-koinbase/home
 https://sites.google.com/view/exte-coinbase/home
 https://sites.google.com/view/exten-us
@@ -5640,7 +5639,6 @@ https://sites.google.com/view/metamsk-chro-faqs/home
 https://sites.google.com/view/metamsk-chrom-hube/home
 https://sites.google.com/view/metamsk-crome-exts/home
 https://sites.google.com/view/metamsk-crypto-in/home
-https://sites.google.com/view/metamsk-extensio/home
 https://sites.google.com/view/metamsk-extension/home
 https://sites.google.com/view/metamsk-extensions/home
 https://sites.google.com/view/metamsk-extenson-help/home
@@ -5655,7 +5653,6 @@ https://sites.google.com/view/metamsk-login-is-a-stand-out-d/metam%c3%a1sk-login
 https://sites.google.com/view/metamsk-o-extonn/home
 https://sites.google.com/view/metamsk-plan-extion
 https://sites.google.com/view/metamsk-plan-extion/home
-https://sites.google.com/view/metamsk-walle/home
 https://sites.google.com/view/metamsk-wallit-extsion/home
 https://sites.google.com/view/metamsk-web-official/home
 https://sites.google.com/view/metamskcd/home
@@ -6221,7 +6218,6 @@ https://sites.google.com/view/public-metmaskk-extn
 https://sites.google.com/view/public-metmaskk-extn/home
 https://sites.google.com/view/public-web-exodus
 https://sites.google.com/view/public-web-exodus/home
-https://sites.google.com/view/public-webmetmask/home
 https://sites.google.com/view/publish-base-cdn/home
 https://sites.google.com/view/publish-meta-extension/home
 https://sites.google.com/view/publish-metamask/home
