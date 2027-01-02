@@ -633,7 +633,6 @@ app-redotpay.app
 app-uniswap.app
 app-uniswapdex.app
 approvals-moonwell.app
-apps-ledqer.app
 apps-phantom.app
 aptclaim.app
 apyx-vote.app

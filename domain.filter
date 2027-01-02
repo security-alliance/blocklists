@@ -633,7 +633,6 @@
 ||app-uniswap.app^$all
 ||app-uniswapdex.app^$all
 ||approvals-moonwell.app^$all
-||apps-ledqer.app^$all
 ||apps-phantom.app^$all
 ||aptclaim.app^$all
 ||apyx-vote.app^$all
