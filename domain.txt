@@ -97230,7 +97230,6 @@ pickashow.com.pk
 pikashowapps.com.pk
 pikashowsapk.com.pk
 tapmad.com.pk
-technoworks.com.pk
 cricfy.pk
 cricfyapp.pk
 uat.base.bh.edu.pk
@@ -100000,7 +99999,6 @@ skinsmonkeyy.sbs
 skyecos.sbs
 skyecosystem.sbs
 skymoneyfdn.sbs
-slimflow.sbs
 slingshotdao.sbs
 sol-spin2026.sbs
 solana-random.sbs
