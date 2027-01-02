@@ -7925,7 +7925,6 @@
 ||help-base-strttrezr.typedream.app^$all
 ||help-bridge-desk.typedream.app^$all
 ||help-connect-trezor-login-faq.typedream.app^$all
-||help-faq-trezor-io-start.typedream.app^$all
 ||help-kraknn-us-eng-views.typedream.app^$all
 ||help-l-edg-er-liv-e.typedream.app^$all
 ||help-robbinhood-support.typedream.app^$all
@@ -8010,7 +8009,6 @@
 ||public-bridge-trezr.typedream.app^$all
 ||public-cnbas-en-us.typedream.app^$all
 ||public-start-treozr.typedream.app^$all
-||public-suite-app-trez.typedream.app^$all
 ||robimfodklogiin-fast.typedream.app^$all
 ||robinhood-com-autth-en.typedream.app^$all
 ||robinhood-exchange-wallet.typedream.app^$all
@@ -8053,7 +8051,6 @@
 ||sso-trezoor-en-learn-login.typedream.app^$all
 ||sso-web-ledger-ledger-live-login.typedream.app^$all
 ||sso-web-ledgerledger-com-start.typedream.app^$all
-||start-bridge-trezors.typedream.app^$all
 ||start-docs-trizors-io.typedream.app^$all
 ||start-en-trazor-web.typedream.app^$all
 ||start-faq-en-trezr--public.typedream.app^$all
@@ -8086,7 +8083,6 @@
 ||tre-zor-io-sso-public.typedream.app^$all
 ||tree-cloud-3783.typedream.app^$all
 ||trezbri--en-us-us.typedream.app^$all
-||trezerio-learn-doce.typedream.app^$all
 ||trezerio-ster-learn.typedream.app^$all
 ||trezoor-io-learn-qw.typedream.app^$all
 ||trezoor-io-lern-clud-web.typedream.app^$all
@@ -8113,7 +8109,6 @@
 ||trezr-io-bridge-en.typedream.app^$all
 ||trezr-io-strt-web.typedream.app^$all
 ||trezur-log-in-feq.typedream.app^$all
-||trezur-portal-io-docs-start.typedream.app^$all
 ||trezzr-suite-sso.typedream.app^$all
 ||trrezorsuite.typedream.app^$all
 ||trzor-bridge-auth.typedream.app^$all
@@ -8121,7 +8116,6 @@
 ||trzor-io-cloud-web.typedream.app^$all
 ||trzor-io-start-authh.typedream.app^$all
 ||trzor-io-strt-cloud.typedream.app^$all
-||trzurs-login.typedream.app^$all
 ||us--ledger-live-crypto-cdn-en.typedream.app^$all
 ||us-conect-ledger-live-login.typedream.app^$all
 ||us-help-base-start-io-com-trezor-us-cdn.typedream.app^$all
@@ -69058,7 +69052,6 @@
 ||io-start-ledgre--en.pages.dev^$all
 ||io-suiet-terezer.pages.dev^$all
 ||io-suiet-terezor.pages.dev^$all
-||io-treasure-suite.pages.dev^$all
 ||io-trezostarts.pages.dev^$all
 ||io-trezr-start-cdn.pages.dev^$all
 ||io-trezrn-eng.pages.dev^$all
