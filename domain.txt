@@ -80882,6 +80882,7 @@ proposals-etherfi.info
 proposals-firelight.info
 proposals-telcoin.info
 proposals-zama.info
+pumpfun.info
 pumpfuns.info
 pumpfunsolana.info
 putty.info
