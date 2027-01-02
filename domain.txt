@@ -7259,6 +7259,7 @@ pump-view.app
 pumpfamily.app
 pumpfun-live.app
 pumpfunguide.app
+pumpfunreferralcode.app
 pumpfuntrading.app
 pumpsnipes.app
 bridge.puslechain.app
