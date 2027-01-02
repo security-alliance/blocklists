@@ -8673,7 +8673,6 @@ eastore-filecoin.vercel.app
 echo-dashboard-phi.vercel.app
 echo-eight-xi.vercel.app
 echo-next-app.vercel.app
-echo-next-boilerplate.vercel.app
 echo-ny.vercel.app
 echo-react-boilerplate.vercel.app
 echo-rlvs.vercel.app

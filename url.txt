@@ -3917,6 +3917,7 @@ https://sites.google.com/view/exodus-web3-walet/home
 https://sites.google.com/view/exodus-web3-walle/home
 https://sites.google.com/view/exodus-web3begin/home
 https://sites.google.com/view/exodus-web3docs/home
+https://sites.google.com/view/exodus-web3gets/home
 https://sites.google.com/view/exodus-web3getting/home
 https://sites.google.com/view/exodus-web3home-en/home
 https://sites.google.com/view/exodus-web3setup/home
@@ -7189,6 +7190,7 @@ https://sites.google.com/view/weben-base--extension/home
 https://sites.google.com/view/webexodus-enrted/home
 https://sites.google.com/view/webexodus-started
 https://sites.google.com/view/webexodus-started/home
+https://sites.google.com/view/webexodus-usage/home
 https://sites.google.com/view/webmetamask-extension/home
 https://sites.google.com/view/webmetamasksso
 https://sites.google.com/view/webmetamasksso/home
