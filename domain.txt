@@ -9170,7 +9170,6 @@ mycloudwallets.vercel.app
 mycollab-node.vercel.app
 mycollabport.vercel.app
 nbddut-i6esa064.vercel.app
-near-dex-swap.vercel.app
 new-ad-resolving.vercel.app
 new-ad-resolving-56rv.vercel.app
 new-ad-resolving-xi3g.vercel.app
