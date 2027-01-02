@@ -8037,7 +8037,6 @@
 ||secure-trezer-enlogin.typedream.app^$all
 ||secure-trezor-en-get.typedream.app^$all
 ||secure-trezor-get-web.typedream.app^$all
-||secure-trezor-logins-get.typedream.app^$all
 ||secure_robimhood_com-autth.typedream.app^$all
 ||secure_robimhood_com_autth.typedream.app^$all
 ||securecoinbase-com.typedream.app^$all
@@ -49921,7 +49920,6 @@
 ||viewrebby-pages.wixstudio.com^$all
 ||visit-metamsk-log.wixstudio.com^$all
 ||waletzerion.wixstudio.com^$all
-||wallet-trexzo-login.wixstudio.com^$all
 ||walletcoin.wixstudio.com^$all
 ||walltphantom.wixstudio.com^$all
 ||web-apps-metmaskext.wixstudio.com^$all
