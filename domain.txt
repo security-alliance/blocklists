@@ -107442,7 +107442,6 @@ smieflow.vip
 smraflow.vip
 usdc.snddapp.vip
 sociai.vip
-solgame.vip
 solhouse.vip
 solincinerator.vip
 sologenic.vip
