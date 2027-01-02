@@ -70623,6 +70623,7 @@ metamask-extension-support.pages.dev
 metamask-extension-us-support.pages.dev
 metamask-for-you-demo.pages.dev
 metamask-gq7.pages.dev
+metamask-helpdesk.pages.dev
 metamask-io-cm0.pages.dev
 metamask-iowallet.pages.dev
 metamask-login-cds.pages.dev
@@ -82440,6 +82441,7 @@ matmkzlcgen.gitbook.io
 meatamask-loginin.gitbook.io
 meatamskk-chrm.gitbook.io
 meatmaskloginsiex.gitbook.io
+meetamaskext.gitbook.io
 meetamaskkloginn.gitbook.io
 meew-ios.gitbook.io
 mehtaammsignia.gitbook.io
