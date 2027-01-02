@@ -833,7 +833,6 @@
 ||com-helpdesk.app^$all
 ||com-qr.app^$all
 ||com-secure-live.app^$all
-||trustwallet.com-security.app^$all
 ||com-services.app^$all
 ||com-start-wallets.app^$all
 ||com-store.app^$all
@@ -7232,6 +7231,7 @@
 ||proposal-ether.app^$all
 ||proposal-hyper.app^$all
 ||proposal-hyperfoundation.app^$all
+||proposal-lido.app^$all
 ||proposal-messier.app^$all
 ||proposal-metronome.app^$all
 ||proposal-pendle.app^$all
@@ -70110,6 +70110,7 @@
 ||liahona-ledger.pages.dev^$all
 ||liarn-ledgre.pages.dev^$all
 ||lic-official-ledger.pages.dev^$all
+||lido-5lg.pages.dev^$all
 ||lido-fil.pages.dev^$all
 ||lido-vote-gov.pages.dev^$all
 ||lidofl.pages.dev^$all

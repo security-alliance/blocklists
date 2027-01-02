@@ -833,7 +833,6 @@ com-find-device.app
 com-helpdesk.app
 com-qr.app
 com-secure-live.app
-trustwallet.com-security.app
 com-services.app
 com-start-wallets.app
 com-store.app
@@ -7232,6 +7231,7 @@ proposal-alert.app
 proposal-ether.app
 proposal-hyper.app
 proposal-hyperfoundation.app
+proposal-lido.app
 proposal-messier.app
 proposal-metronome.app
 proposal-pendle.app
@@ -70110,6 +70110,7 @@ lia-ledger-web.pages.dev
 liahona-ledger.pages.dev
 liarn-ledgre.pages.dev
 lic-official-ledger.pages.dev
+lido-5lg.pages.dev
 lido-fil.pages.dev
 lido-vote-gov.pages.dev
 lidofl.pages.dev
