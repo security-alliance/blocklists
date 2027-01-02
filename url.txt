@@ -3977,7 +3977,6 @@ https://sites.google.com/view/exodus-webwalet/home
 https://sites.google.com/view/exodus-ws/home
 https://sites.google.com/view/exodusap/home
 https://sites.google.com/view/exodussus/home
-https://sites.google.com/view/exodusu/home
 https://sites.google.com/view/exoduswalletdownloadvscieldxx/home
 https://sites.google.com/view/exoduswalletsdownloadvscieldx/home
 https://sites.google.com/view/exodusweb-multichain/home
@@ -4424,7 +4423,6 @@ https://sites.google.com/view/home-nav-extension/home
 https://sites.google.com/view/home-page-base-cdn/home
 https://sites.google.com/view/home-page-base/home
 https://sites.google.com/view/home-wallet-koinbase/home
-https://sites.google.com/view/home-web-exodus/home
 https://sites.google.com/view/homeapp-bitbuy/home
 https://sites.google.com/view/homeapps-bitbuy-/home
 https://sites.google.com/view/homeen-page-metamask
@@ -6711,7 +6709,6 @@ https://sites.google.com/view/started-metamsk/home
 https://sites.google.com/view/started-metamskext-en/home
 https://sites.google.com/view/started-metamskyu/home
 https://sites.google.com/view/started-web-exodus/home
-https://sites.google.com/view/starts-homdd/home
 https://sites.google.com/view/startspp-exoduus/home
 https://sites.google.com/view/stellar-wallet-for-mac
 https://sites.google.com/view/stellar-wallet-for-mac/inicio
@@ -7044,7 +7041,6 @@ https://sites.google.com/view/view-base-extensionn/home
 https://sites.google.com/view/view-coinbse-extension/home
 https://sites.google.com/view/view-coinbse-extenson
 https://sites.google.com/view/view-exodos-en/home
-https://sites.google.com/view/view-exudos-en/home
 https://sites.google.com/view/view-global-metaamask/home
 https://sites.google.com/view/view-koinbaseapp/home
 https://sites.google.com/view/view-liveexodus
