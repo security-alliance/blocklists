@@ -111772,7 +111772,6 @@ kinetiq-rewarding.xyz
 kinetiq-rewardings.xyz
 kinetiq-rewards.xyz
 kinetiq-shareholders.xyz
-kinetiq-snapshot.xyz
 kinetiq-snapshots.xyz
 kinetiq-staking.xyz
 kinetiq-stakings.xyz
