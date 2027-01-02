@@ -16678,7 +16678,6 @@ nexusvanguard.click
 noclaims.click
 novixrp.click
 nowpaywalletfix.click
-ondofinance.click
 ondoperpetuals.click
 ondoperps.click
 based.one-eco.click
@@ -95660,7 +95659,6 @@ pc-apps.org
 pc-trezorsuite.org
 peakaml.org
 pengu-allocations.org
-pentecotedelafoi.org
 pepe-dashboard.org
 perform-x.org
 phantom-extension.org
@@ -110193,7 +110191,6 @@ eigencloud-vote.xyz
 eigencloudbuilders.xyz
 eigencloudtalent.xyz
 app.eigendlayer.xyz
-eigenfix.xyz
 eigenlaqer.xyz
 pay.eigenlayerfoundation.xyz
 eigenlayernet.xyz
