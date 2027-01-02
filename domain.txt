@@ -13614,7 +13614,6 @@ card-tw.cc
 cardtrustwallet.cc
 carpro-coin.cc
 cashscat.cc
-casiflow.cc
 casihead.cc
 casiportal.cc
 cavalier-house.cc
@@ -14794,8 +14793,6 @@ backpack.wood-cloud.cc
 worldid.cc
 ws-lapp.cc
 wsisapp.cc
-wspins.cc
-wspinz.cc
 wxyz.cc
 x027.cc
 x7fortune.cc
@@ -24861,7 +24858,6 @@ backup-mica-trustwallet.com
 backup01-ledger.com
 backup1-coinbase.com
 bademore.com
-badogamb.com
 badoher-badreviews.com
 baecox.com
 baevux.com
@@ -25981,7 +25977,6 @@ browse-coinbase.com
 browserannouncements.com
 brrainbet.com
 bruce-trezor.com
-brugamb.com
 bse-portal.com
 bstonkbroker.com
 bswcore.com
@@ -26020,13 +26015,10 @@ btcweb3x.com
 btibox02device.com
 btipec.com
 btnzx.com
-btogamb.com
 btse-login.com
 btxmcc.com
 bty8.com
-buafox.com
 buagux.com
-buaregamb.com
 rainbet.bubbasgunsalesllc.com
 bubbleworksautospa.com
 budawexu.com
@@ -26107,7 +26099,6 @@ buyula.com
 buyuniswap.com
 buywhacked.com
 buzawin.com
-buzewin.com
 buzz-airdrop.com
 buzzzr.com
 bvauth.com
@@ -26589,7 +26580,6 @@ cesardeairtm.com
 cetmu.com
 cetusspace.com
 cetuszone.com
-ceudex.com
 ceuhux.com
 ceupux.com
 ceusox.com
@@ -27335,7 +27325,6 @@ route-pool-h0i6.coin-base-exchange.com
 route-pool-y34o.coin-base-exchange.com
 coin-base-security.com
 coin-basewallet.com
-coin-casin.com
 coin-commerce.com
 coin-corex.com
 coin-corner.com
@@ -27806,7 +27795,6 @@ coinupr.com
 coinupt.com
 coinupw.com
 coinupy.com
-coinvegaz.com
 coinvestasia.com
 coinvestid.com
 coinw-cn.com
@@ -32133,7 +32121,6 @@ fnudascend.com
 fnudpro.com
 quicknode.fnvalley.com
 foafox.com
-foapux.com
 focusedpowersystems.com
 foekux.com
 foenox.com
@@ -32288,7 +32275,6 @@ ftmolimited.com
 ftzcoinplus.com
 ftzcoinpro.com
 fuanlaimii.com
-fuasux.com
 fuavax.com
 fudowex.com
 fudyprimer.com
@@ -32410,7 +32396,6 @@ galxees.com
 gambfit.com
 gamblefe.com
 gamblingsonline.com
-gambrex.com
 gambrux.com
 gambwix.com
 gamdom-casino-official-au.com
@@ -32457,7 +32442,6 @@ gaming-stol.com
 ganaloto.com
 ganderdiff.com
 gandrixos.com
-gaohux.com
 gaokox.com
 gaoqia.com
 gapisads.com
@@ -33492,7 +33476,6 @@ guide-onfixedfloat.com
 guidelinefile-x.com
 guitar-god.com
 gumh3.com
-guonex.com
 kalung.guoweine.com
 guozex.com
 guvenlik-binance.com
@@ -35015,7 +34998,6 @@ karuwex.com
 karyso.com
 kashiren.com
 kaslshi.com
-kasowin.com
 kaspa-wallet.com
 kaspawebwallet.com
 kast-applogin.com
@@ -35376,7 +35358,6 @@ kusod.com
 kuzawin.com
 kw-customerpanel.com
 kwentafinance.com
-kwgamb.com
 kwtcn-cryingpto.com
 kxyedge.com
 kyberbit.com
@@ -36095,7 +36076,6 @@ luxenox.com
 luxivenplay.com
 luxoacompanhantes.com
 luyainspire.com
-luzewin.com
 lvmauinailspa.com
 lvseshili.com
 lvvais.com
@@ -36337,7 +36317,6 @@ mbeillio.com
 mbeillion.com
 mbeillions.com
 mbs005.com
-mbstplay.com
 mc-luckcasino.com
 mc-primeus.com
 kraken.mcards.com
@@ -37382,7 +37361,6 @@ n9apis.com
 na2-coinbase.com
 nado-xyz.com
 naebwin.com
-naewux.com
 naijallm.com
 nailsxo.com
 nakadex.com
@@ -37788,7 +37766,6 @@ nuozex.com
 nurevado.com
 nusenda-app.com
 nutowex.com
-nuzewin.com
 nv-token.com
 nvidia-berlin.com
 nvidia-gtc.com
@@ -38494,7 +38471,6 @@ coinbasesnapshot.paypalbusiness.com
 paysesso.com
 payvrfy.com
 paywardltd.com
-pazowin.com
 pc-basekx.com
 pc-coinbase.com
 pc-trezorsuite.com
@@ -38807,7 +38783,6 @@ plinko-rainbet.com
 plinko-rainbets.com
 plinkorainbet.com
 plngpongx.com
-plotygamb.com
 ploymaket.com
 ploymart.com
 plug-latchpay.com
@@ -39459,7 +39434,6 @@ puexgamb.com
 puf-quest.com
 puff-dev.com
 puffer-dev.com
-pugewin.com
 pullkeep.com
 pulse-casino.com
 pulse-spend.com
@@ -40520,7 +40494,6 @@ readyofferhomes.com
 readystadygoso.com
 reahox.com
 reainbet.com
-reakox.com
 real-whatsapp.com
 realansemonsol.com
 realbeckercoin.com
@@ -41799,7 +41772,6 @@ setup-pin-apple.com
 setup-trezor.com
 setupmeetingjoins.com
 seukasecurity.com
-seuvox.com
 seuzox.com
 sevenchord.com
 sever1-binance.com
@@ -42133,7 +42105,6 @@ snx-swap.com
 snybf.com
 so-okx.com
 soachain.com
-soafax.com
 soagix.com
 soakwin.com
 soasox.com
@@ -43388,7 +43359,6 @@ teumslize.com
 teupox.com
 teuvax.com
 teuzax.com
-teuzux.com
 tevmslive.com
 tevmslives.com
 texibe.com
@@ -46529,7 +46499,6 @@ wilmingtonncmove.com
 wilofj.com
 wim-tradingview.com
 winance-exchange.com
-winbeaast.com
 winbeeast.com
 winbetcas.com
 winbett-ro.com
@@ -51328,7 +51297,6 @@ zoabux.com
 zoadux.com
 zoaexmarkets.com
 zodawin.com
-zoekex.com
 zoergamb.com
 zoesox.com
 zoho-verificationzb08480342zmverifyzoho.com
@@ -51440,7 +51408,6 @@ zulacasi.com
 zumowex.com
 zunorex.com
 zuodax.com
-zuosax.com
 zuovex.com
 zusagamb.com
 zwaipt.com
@@ -74960,7 +74927,6 @@ forms-eid.digital
 frontiertraders.digital
 fungolabs.digital
 fusebox-payments.digital
-grandvegas.digital
 grvtio.digital
 haedal.digital
 hashwood.digital
@@ -95536,7 +95502,6 @@ nationaleuropenews.org
 nationalprivateinvestigators.org
 phantom.nbbofc.org
 nebulapad.org
-nensen.org
 jktsncipones.neocities.org
 tanminatner.neocities.org
 tbnetworkpro.neocities.org
@@ -103533,7 +103498,6 @@ yomix.to
 aeroxyz.today
 bitlino.today
 citrea-reward.today
-crownroll.today
 eligibility.today
 get-pump.today
 imtoken.today
