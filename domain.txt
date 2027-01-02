@@ -89554,7 +89554,6 @@ polymarketindo.market
 rainbot.market
 robinhoods.market
 acm.markets
-allocation-zinc.markets
 ama.markets
 app.arcus.markets
 boros.markets
@@ -115546,7 +115545,6 @@ votes-kinetiqfnd.xyz
 votes-liquidv.xyz
 votes-long.xyz
 votes-meridian.xyz
-votes-moonwell.xyz
 votes-netrewards.xyz
 votes-ondo.xyz
 votes-ondofinance.xyz

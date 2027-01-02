@@ -89554,7 +89554,6 @@
 ||rainbot.market^$all
 ||robinhoods.market^$all
 ||acm.markets^$all
-||allocation-zinc.markets^$all
 ||ama.markets^$all
 ||app.arcus.markets^$all
 ||boros.markets^$all
@@ -115546,7 +115545,6 @@
 ||votes-liquidv.xyz^$all
 ||votes-long.xyz^$all
 ||votes-meridian.xyz^$all
-||votes-moonwell.xyz^$all
 ||votes-netrewards.xyz^$all
 ||votes-ondo.xyz^$all
 ||votes-ondofinance.xyz^$all
