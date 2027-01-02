@@ -5211,7 +5211,6 @@ https://sites.google.com/view/learn-koinbase-walet/home
 https://sites.google.com/view/learn-meta-extension/home
 https://sites.google.com/view/learn-metamask/home
 https://sites.google.com/view/learn-metameskweb/home
-https://sites.google.com/view/learn-metamks/home
 https://sites.google.com/view/learn-metamsk-wallet/home
 https://sites.google.com/view/learn-metamsk/home
 https://sites.google.com/view/learn-metimask-en/home
@@ -5682,7 +5681,6 @@ https://sites.google.com/view/metmask-web-help/home
 https://sites.google.com/view/metmaskext-com/home
 https://sites.google.com/view/metmsk-ext
 https://sites.google.com/view/metmsk-ext/home
-https://sites.google.com/view/metmsk-logn-en/home
 https://sites.google.com/view/metmusk-chrm-ext/home
 https://sites.google.com/view/metomacklog
 https://sites.google.com/view/metomacklog/home
