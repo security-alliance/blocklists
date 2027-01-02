@@ -74774,7 +74774,6 @@ app.curveboard.digital
 deltafi.digital
 derivexyz.digital
 designinrivercurve.digital
-digital-cc.digital
 dopler.digital
 dopplerfinance-genesis.digital
 elion.digital
