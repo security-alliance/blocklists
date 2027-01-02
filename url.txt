@@ -4404,7 +4404,6 @@ https://sites.google.com/view/home-koinbase-cdn/home
 https://sites.google.com/view/home-koinbase-eng/home
 https://sites.google.com/view/home-live-metamask/home
 https://sites.google.com/view/home-login-bitbuy/home
-https://sites.google.com/view/home-maskextension/home
 https://sites.google.com/view/home-metamask-en/home
 https://sites.google.com/view/home-metamask-exton/home
 https://sites.google.com/view/home-metamask-services/home
@@ -4832,7 +4831,6 @@ https://sites.google.com/view/intro-homecoinbase/home
 https://sites.google.com/view/intro-learneds/home
 https://sites.google.com/view/intro-metamask-ext/home
 https://sites.google.com/view/intro-metamask-extension/home
-https://sites.google.com/view/intro-metamask-homes/home
 https://sites.google.com/view/intro-metamaskapp/home
 https://sites.google.com/view/intro-metamsk-en/home
 https://sites.google.com/view/intro-metmskextn-cdn/home
@@ -5543,7 +5541,6 @@ https://sites.google.com/view/metamas-eng-exten/home
 https://sites.google.com/view/metamas-extension-/home
 https://sites.google.com/view/metamas-us
 https://sites.google.com/view/metamas-us/home
-https://sites.google.com/view/metamas-watt/home
 https://sites.google.com/view/metamasintro/home
 https://sites.google.com/view/metamask--extensio-
 https://sites.google.com/view/metamask--extensio-/home
@@ -5580,7 +5577,6 @@ https://sites.google.com/view/metamask-hub-exton/home
 https://sites.google.com/view/metamask-hubstarts/home
 https://sites.google.com/view/metamask-info/home
 https://sites.google.com/view/metamask-install-en/home
-https://sites.google.com/view/metamask-into-extension/home
 https://sites.google.com/view/metamask-intro-eng/home
 https://sites.google.com/view/metamask-intro-guide/home
 https://sites.google.com/view/metamask-intrro/home
@@ -7229,7 +7225,6 @@ https://sites.google.com/view/webexodus-started
 https://sites.google.com/view/webexodus-started/home
 https://sites.google.com/view/webexodus-usage/home
 https://sites.google.com/view/webexodus-wallet/home
-https://sites.google.com/view/webmetamask-extension/home
 https://sites.google.com/view/webmetamasksso
 https://sites.google.com/view/webmetamasksso/home
 https://sites.google.com/view/webmetmask-cdn/home
