@@ -65726,7 +65726,6 @@
 ||ask-ledgr-live.pages.dev^$all
 ||ask-ledgrlogin-eng.pages.dev^$all
 ||ask-ledgrwalet-liv.pages.dev^$all
-||ask-terezr-suits.pages.dev^$all
 ||asked-consbase-siign-in-cloud.pages.dev^$all
 ||asks-trezr-suiet.pages.dev^$all
 ||askveniceai.pages.dev^$all
@@ -100947,6 +100946,7 @@
 ||bitflyerjp.site^$all
 ||bitgeti.site^$all
 ||aave.bitium.site^$all
+||bitrefill.site^$all
 ||blacklist-app.site^$all
 ||blockchain-node.site^$all
 ||bluefin789s.site^$all
