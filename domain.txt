@@ -84580,7 +84580,6 @@ wallet-client.io
 wallet-diagnostic-trezor.io
 wallet-kaspanet.io
 wallet-security-trezor.io
-wallet-web.io
 walletexodus.io
 wallettrezor.io
 waxai.io
