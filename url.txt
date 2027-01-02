@@ -3070,7 +3070,6 @@ https://sites.google.com/view/browse-metamask/home
 https://sites.google.com/view/browse-wallet-coinbase/home
 https://sites.google.com/view/browse-walletcoinbase/home
 https://sites.google.com/view/browse-web-coinbase/home
-https://sites.google.com/view/browse-web-exodus/home
 https://sites.google.com/view/browser-base-sso/home
 https://sites.google.com/view/browser-coinbase-auth
 https://sites.google.com/view/browser-coinbase-auth/home
@@ -3937,7 +3936,6 @@ https://sites.google.com/view/exodu--us/home
 https://sites.google.com/view/exodu-web-sso/home
 https://sites.google.com/view/exodus---su
 https://sites.google.com/view/exodus---su/home
-https://sites.google.com/view/exodus-base-home/home
 https://sites.google.com/view/exodus-bitcoin-address-check
 https://sites.google.com/view/exodus-client/home
 https://sites.google.com/view/exodus-en-guide/home
@@ -3948,7 +3946,6 @@ https://sites.google.com/view/exodus-hub-start
 https://sites.google.com/view/exodus-hub-start/home
 https://sites.google.com/view/exodus-hubstas
 https://sites.google.com/view/exodus-hubstas/home
-https://sites.google.com/view/exodus-key-wallet/home
 https://sites.google.com/view/exodus-learn-cdn/home
 https://sites.google.com/view/exodus-login-us
 https://sites.google.com/view/exodus-login-us/home
@@ -4002,7 +3999,6 @@ https://sites.google.com/view/exodusweb3-browsr/home
 https://sites.google.com/view/exodusweb3-cdn
 https://sites.google.com/view/exodusweb3-cdn/home
 https://sites.google.com/view/exodusweb3-home-en/home
-https://sites.google.com/view/exodusweb3-homes/home
 https://sites.google.com/view/exodusweb3-learnapp
 https://sites.google.com/view/exodusweb3-learnapp/home
 https://sites.google.com/view/exodusweb3-livestart/home
@@ -5882,7 +5878,6 @@ https://sites.google.com/view/new-coinbase-app/home
 https://sites.google.com/view/new-coinbase-intro/home
 https://sites.google.com/view/new-coinbase/home
 https://sites.google.com/view/new-exodus-wallet/home
-https://sites.google.com/view/new-exodus-webstart/home
 https://sites.google.com/view/new-extension-pro/home
 https://sites.google.com/view/new-home-coinbase/home
 https://sites.google.com/view/new-metamsk-exts/home
