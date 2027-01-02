@@ -112219,7 +112219,6 @@ metarnask-rewards.xyz
 mete-ag.xyz
 meteoag.xyz
 meteora-claim.xyz
-metis-migrate.xyz
 metis-v2.xyz
 metiscouncil.xyz
 metodayverificationnowarc.xyz
