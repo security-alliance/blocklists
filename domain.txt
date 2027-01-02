@@ -7622,7 +7622,6 @@ taskbarx.app
 team-coinbase.app
 teamlives.app
 teamms.app
-teams-invite.app
 teams-live.app
 teamslive.app
 teamsmeeting.app
@@ -38657,7 +38656,6 @@ play-bovadaa.com
 play-catecoin.com
 play-fortunecoin.com
 play-gd.com
-play-google-store-mega-nz.com
 play-mcluck.com
 play-ojo-casino.com
 play-rainbet.com
@@ -75229,7 +75227,6 @@ tax-documents.es
 teams-microsoft.es
 trezor.es
 trust-help.es
-us02web.es
 uss01web.es
 exoduspay-online.viewloadss-0.es
 virtualbox.es
@@ -93515,7 +93512,6 @@ meets-on.online
 meets-us.online
 meets-web.online
 meets-webs.online
-meetsdk.online
 mefex.online
 mein-status.online
 meme-world.online
@@ -94003,7 +93999,6 @@ valutaglobal.online
 vantiferete.online
 var-ra.online
 tge.variational.online
-vcallsdk.online
 vectorapi.online
 airdrop.velarteam.online
 velnorabnk.online
@@ -106707,7 +106702,6 @@ us03bin.us
 us03lives.us
 us04-web-zoom.us
 us04live.us
-us04webmeetinginvite.us
 us04webzoominvite.us
 us05-webzoom.us
 us05lives.us
@@ -106814,7 +106808,6 @@ us68zoom.us
 us69zoom.us
 us70zoom.us
 us71webzoom.us
-us722web.us
 us72zoom.us
 us73zoom.us
 us74zoom.us
@@ -106875,7 +106868,6 @@ view-zoom.us
 viewfile-docue-sign.us
 viewonedrive.us
 viresto.us
-virtualconnect.us
 virtualcountry.us
 vveb04.us
 w05zoom.us
