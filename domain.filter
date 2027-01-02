@@ -67082,7 +67082,9 @@
 ||dev-metamask-io.pages.dev^$all
 ||dev-opensee-io.pages.dev^$all
 ||dev-us-log-ledger-home.pages.dev^$all
+||developer-trustie-wallets.pages.dev^$all
 ||developer-trusts-wallet.pages.dev^$all
+||developers-trusti-wallet.pages.dev^$all
 ||developertrusts-wallet.pages.dev^$all
 ||device-ledger-en.pages.dev^$all
 ||device-ledgr--desktop.pages.dev^$all
