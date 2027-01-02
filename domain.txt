@@ -47686,7 +47686,6 @@ en-rebbaynav.wixstudio.com
 en-rebbyycdn.wixstudio.com
 en-rubbyy-apps.wixstudio.com
 en-startsapp-ledge.wixstudio.com
-en-trezoesso.wixstudio.com
 en-trezsuites.wixstudio.com
 en-trrustextension.wixstudio.com
 en-trust-apps.wixstudio.com
