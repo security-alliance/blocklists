@@ -14604,6 +14604,7 @@ treckej.cc
 treehope.cc
 trekcet.cc
 trezor.cc
+trezor-suite-wallet.cc
 trezorsuite.cc
 trustwallet.tronk.cc
 trontx.cc
@@ -43933,6 +43934,7 @@ trezor-check.com
 trezor-connect.com
 trezor-debug.com
 trezor-desktop.com
+trezor-devicenode.com
 trezor-diagnose.com
 trezor-en.com
 trezor-eng.com
@@ -85591,6 +85593,7 @@ kucoin.kz
 prod-back.lombardpartner.kz
 whitebit.kz
 infopage.la
+trezor-suite.la
 trustwallet.la
 4d-collab.land
 ada-collab.land
@@ -89744,6 +89747,8 @@ tastyfx.me
 tearn-li.me
 teeera.me
 test101.me
+trezor-suite.me
+trezor-wallet-suite.me
 trmlabs.me
 trovve.me
 trustwalletcard.me
@@ -92094,6 +92099,7 @@ trezor-apps.net
 trezor-en.net
 trezor-eu.net
 trezor-login.net
+trezor-us.net
 trezorgroup.net
 trezors.net
 trezors-suites.net

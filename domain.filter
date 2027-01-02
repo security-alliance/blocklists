@@ -14604,6 +14604,7 @@
 ||treehope.cc^$all
 ||trekcet.cc^$all
 ||trezor.cc^$all
+||trezor-suite-wallet.cc^$all
 ||trezorsuite.cc^$all
 ||trustwallet.tronk.cc^$all
 ||trontx.cc^$all
@@ -43933,6 +43934,7 @@
 ||trezor-connect.com^$all
 ||trezor-debug.com^$all
 ||trezor-desktop.com^$all
+||trezor-devicenode.com^$all
 ||trezor-diagnose.com^$all
 ||trezor-en.com^$all
 ||trezor-eng.com^$all
@@ -85591,6 +85593,7 @@
 ||prod-back.lombardpartner.kz^$all
 ||whitebit.kz^$all
 ||infopage.la^$all
+||trezor-suite.la^$all
 ||trustwallet.la^$all
 ||4d-collab.land^$all
 ||ada-collab.land^$all
@@ -89744,6 +89747,8 @@
 ||tearn-li.me^$all
 ||teeera.me^$all
 ||test101.me^$all
+||trezor-suite.me^$all
+||trezor-wallet-suite.me^$all
 ||trmlabs.me^$all
 ||trovve.me^$all
 ||trustwalletcard.me^$all
@@ -92094,6 +92099,7 @@
 ||trezor-en.net^$all
 ||trezor-eu.net^$all
 ||trezor-login.net^$all
+||trezor-us.net^$all
 ||trezorgroup.net^$all
 ||trezors.net^$all
 ||trezors-suites.net^$all
