@@ -72931,6 +72931,7 @@ trust-wllt.pages.dev
 trust-wollaet-io.pages.dev
 trust-wollaet-us.pages.dev
 trustbank-sbs.pages.dev
+trustcard-new.pages.dev
 trustcardwallet.pages.dev
 trustd-wallet.pages.dev
 truste-walleat-web.pages.dev
