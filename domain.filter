@@ -7813,7 +7813,6 @@
 ||typedai.app^$all
 ||about_en-bridgtrzr-public.typedream.app^$all
 ||access--robimhood--com--authd.typedream.app^$all
-||access-divace-bridge.typedream.app^$all
 ||access-robinhood-login-io.typedream.app^$all
 ||access-treze-login.typedream.app^$all
 ||access-trezor-login-sso.typedream.app^$all
@@ -7863,7 +7862,6 @@
 ||docs--login--ledger-live-desktop-io.typedream.app^$all
 ||docs--login--trezor--cdn--io.typedream.app^$all
 ||docs-io-trezor.typedream.app^$all
-||docs-suite-trezr-cdn.typedream.app^$all
 ||docs-trzr-suite.typedream.app^$all
 ||docs_exouds_a.typedream.app^$all
 ||dow-nload-ledger-live--doc.typedream.app^$all
@@ -7880,7 +7878,6 @@
 ||en-trazor-io-starts-auths.typedream.app^$all
 ||en-treezer-cdn-sso.typedream.app^$all
 ||en-treezer-login-us.typedream.app^$all
-||en-treezer-logins-cdns.typedream.app^$all
 ||en-treezer-us-logins.typedream.app^$all
 ||en-treezor-logins.typedream.app^$all
 ||en-trezo-secure-faq.typedream.app^$all
@@ -7897,7 +7894,6 @@
 ||eng-trzor-io-suite.typedream.app^$all
 ||eng-trzor-welcome-se.typedream.app^$all
 ||eng-trzor-wlc-sso.typedream.app^$all
-||es-trezor--io-logins.typedream.app^$all
 ||exchange-baseswap-dex.typedream.app^$all
 ||exo-dus-en.typedream.app^$all
 ||extension-coincom-base.typedream.app^$all
@@ -7914,7 +7910,6 @@
 ||faq-trezr-docs-io.typedream.app^$all
 ||faq-trezur-public-en-us.typedream.app^$all
 ||faq-trzor-bridge-public.typedream.app^$all
-||faqs-tre-zor-un.typedream.app^$all
 ||faqtrezowalltt.typedream.app^$all
 ||fi-baseswap-dex.typedream.app^$all
 ||get-help-robinhood-login.typedream.app^$all
@@ -7948,7 +7943,6 @@
 ||learn-bitstamp-login-web.typedream.app^$all
 ||learn-bridg-trzor-ai.typedream.app^$all
 ||learn-bridge-trez-en.typedream.app^$all
-||learn-bridge-trezrr-public.typedream.app^$all
 ||learn-s-start-trezr--quick--help.typedream.app^$all
 ||learn-s-start-trezr-quick-help.typedream.app^$all
 ||learn-suite-trezzr-us.typedream.app^$all
@@ -7967,7 +7961,6 @@
 ||log--coinsquare-app.typedream.app^$all
 ||log_coinsquare__secure-support.typedream.app^$all
 ||log_coinsquare_secure.typedream.app^$all
-||login-manage-trezoor-en.typedream.app^$all
 ||login-trezor-cdn-sso-us.typedream.app^$all
 ||loginrobin-hood-com.typedream.app^$all
 ||manage-io-start-trezer-app.typedream.app^$all
@@ -8053,7 +8046,6 @@
 ||start-docs-trizors-io.typedream.app^$all
 ||start-en-trazor-web.typedream.app^$all
 ||start-faq-en-trezr--public.typedream.app^$all
-||start-faq-en-trezr-cdn.typedream.app^$all
 ||start-io-treazr-public.typedream.app^$all
 ||start-io-trezr-lo-gin-cdn-en.typedream.app^$all
 ||start-io-trezr-login-cdn.typedream.app^$all
@@ -8080,7 +8072,6 @@
 ||tre-zoor-trezurr-login-docs.typedream.app^$all
 ||tre-zor-io-sso-public.typedream.app^$all
 ||tree-cloud-3783.typedream.app^$all
-||trezbri--en-us-us.typedream.app^$all
 ||trezoor-io-learn-qw.typedream.app^$all
 ||trezoor-io-lern-clud-web.typedream.app^$all
 ||trezor-bridge-get.typedream.app^$all
@@ -8124,7 +8115,6 @@
 ||web-coinsqair-com.typedream.app^$all
 ||web-conect-us-ledger-live-wallet.typedream.app^$all
 ||web-en-robinhood-login-auth.typedream.app^$all
-||web-eng-bridge-trezo.typedream.app^$all
 ||web-faq-start-help_trezor_io.typedream.app^$all
 ||web-faq-trezor-eng-public.typedream.app^$all
 ||web-io-hardware-docs.typedream.app^$all
@@ -77970,6 +77960,7 @@
 ||blockchain-transaction.help^$all
 ||bullpen.help^$all
 ||buytrx.help^$all
+||castvotes.help^$all
 ||cbsupport.help^$all
 ||centre-commande.help^$all
 ||check-crypto.help^$all
@@ -81750,7 +81741,6 @@
 ||account-security-metamask.io^$all
 ||account-security-trezor.io^$all
 ||accounts-metamask.io^$all
-||acrossbridge.io^$all
 ||aegisaml.io^$all
 ||aevachain.io^$all
 ||afghanmarket.io^$all
