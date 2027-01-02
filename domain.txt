@@ -68383,6 +68383,7 @@ get-trzrsuite-io.pages.dev
 get-us-desktop-ledgr.pages.dev
 get-us-lgn-ledgr.pages.dev
 get-us-robinhood.pages.dev
+get-usual-backend.pages.dev
 get-wllt-ledgrlive-io.pages.dev
 get-x-krakan.pages.dev
 getall-axp.pages.dev
