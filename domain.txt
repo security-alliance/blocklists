@@ -103582,7 +103582,6 @@ ensou.tools
 polysniper.tools
 0authaccessportal.top
 0xhares.top
-near.100pad.top
 118-scale-model.top
 118scalemodels.top
 123213.top
@@ -103881,7 +103880,6 @@ bitcoin-price-usd2.top
 bitcoinhyper-layer1web.top
 bitcoinhyper2.top
 bitcoinmixers.top
-near.bitdpad.top
 aave.bitexo.top
 bitfiba.top
 bitfibiu.top
