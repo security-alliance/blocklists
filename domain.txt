@@ -7079,6 +7079,7 @@ wallet-connectify.netlify.app
 wallet-help-center.netlify.app
 walletconnect--stellar-vault.netlify.app
 walletconnect0.netlify.app
+web-3-wallet.netlify.app
 web3-chains.netlify.app
 web3dappschain.netlify.app
 web3launch.netlify.app
