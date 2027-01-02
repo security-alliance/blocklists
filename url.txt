@@ -3923,7 +3923,6 @@ https://sites.google.com/view/exchange-coinbase-en/home
 https://sites.google.com/view/exchange-coinpro/home
 https://sites.google.com/view/exdus-en-web/home
 https://sites.google.com/view/exdus-eng-web/home
-https://sites.google.com/view/exode-us-web-guid/home
 https://sites.google.com/view/exodos-web-en/home
 https://sites.google.com/view/exodos-yys/home
 https://sites.google.com/view/exodous-web
@@ -3966,7 +3965,6 @@ https://sites.google.com/view/exodus-web3-get
 https://sites.google.com/view/exodus-web3-get/home
 https://sites.google.com/view/exodus-web3-key/home
 https://sites.google.com/view/exodus-web3-walet/home
-https://sites.google.com/view/exodus-web3-walle/home
 https://sites.google.com/view/exodus-web3begin/home
 https://sites.google.com/view/exodus-web3docs/home
 https://sites.google.com/view/exodus-web3gets/home
@@ -6708,7 +6706,6 @@ https://sites.google.com/view/started-metamsk-ext/home
 https://sites.google.com/view/started-metamsk/home
 https://sites.google.com/view/started-metamskext-en/home
 https://sites.google.com/view/started-metamskyu/home
-https://sites.google.com/view/started-web-exodus/home
 https://sites.google.com/view/startspp-exoduus/home
 https://sites.google.com/view/stellar-wallet-for-mac
 https://sites.google.com/view/stellar-wallet-for-mac/inicio
@@ -7240,7 +7237,6 @@ https://sites.google.com/view/webcom-pro/home
 https://sites.google.com/view/webe-exodus
 https://sites.google.com/view/webe-exodus/home
 https://sites.google.com/view/weben-base--extension/home
-https://sites.google.com/view/webexodus-enrted/home
 https://sites.google.com/view/webexodus-started
 https://sites.google.com/view/webexodus-started/home
 https://sites.google.com/view/webexodus-usage/home
