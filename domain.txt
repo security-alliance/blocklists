@@ -1390,7 +1390,6 @@ kaminodex.app
 kamlno.app
 card.kastpay.app
 keplrdesktopwallet.app
-kill0.app
 kimchionsol.app
 kinetiq-fnd.app
 kinetiq-governance.app
@@ -33479,7 +33478,6 @@ gumh3.com
 kalung.guoweine.com
 guozex.com
 guvenlik-binance.com
-gvtewxy.com
 gwtalk.com
 gxecghz.com
 gxeeut.com
