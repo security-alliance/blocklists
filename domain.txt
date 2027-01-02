@@ -79903,7 +79903,6 @@ foundation.com.im
 hdstreamz.com.im
 hyperliquid.com.im
 monero.com.im
-ms-live.com.im
 simpleswap.com.im
 trezor.com.im
 tronscan.com.im
@@ -89958,7 +89957,6 @@ strenduscasinobono.com.mx
 strenduscasinoonline.com.mx
 strendusmexico.com.mx
 sushiswap.com.mx
-teams-live.com.mx
 trezor-app.com.mx
 trezor-eu.com.mx
 trezor-uk.com.mx
