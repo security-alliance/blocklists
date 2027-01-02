@@ -32010,7 +32010,7 @@ flap-drop.com
 flapshdash.com
 flare-bridge.com
 verify.flare-crypto.com
-support.flare-dapps.com
+flare-dapps.com
 flare-fassetsmint.com
 flare27.com
 flarechainline.com
@@ -70681,7 +70681,6 @@ meteora-treasury.pages.dev
 meteorasdkngsemp.pages.dev
 meth-mantle-xyz-campaigns-methamorphosis-quests.pages.dev
 metis-mail.pages.dev
-metisdao.pages.dev
 metmask-extension-io.pages.dev
 metmsk-logn-auth.pages.dev
 metric-vote.pages.dev
@@ -92539,6 +92538,7 @@ flaer.network
 flare-eco.network
 flare-rewards.network
 flaredirect.network
+flaredrops.network
 flarestaking.network
 flarewalletpc.network
 flarexrp.network

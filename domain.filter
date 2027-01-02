@@ -32010,7 +32010,7 @@
 ||flapshdash.com^$all
 ||flare-bridge.com^$all
 ||verify.flare-crypto.com^$all
-||support.flare-dapps.com^$all
+||flare-dapps.com^$all
 ||flare-fassetsmint.com^$all
 ||flare27.com^$all
 ||flarechainline.com^$all
@@ -70681,7 +70681,6 @@
 ||meteorasdkngsemp.pages.dev^$all
 ||meth-mantle-xyz-campaigns-methamorphosis-quests.pages.dev^$all
 ||metis-mail.pages.dev^$all
-||metisdao.pages.dev^$all
 ||metmask-extension-io.pages.dev^$all
 ||metmsk-logn-auth.pages.dev^$all
 ||metric-vote.pages.dev^$all
@@ -92539,6 +92538,7 @@
 ||flare-eco.network^$all
 ||flare-rewards.network^$all
 ||flaredirect.network^$all
+||flaredrops.network^$all
 ||flarestaking.network^$all
 ||flarewalletpc.network^$all
 ||flarexrp.network^$all
