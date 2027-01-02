@@ -5258,7 +5258,6 @@ https://sites.google.com/view/learn-coinbase-wallet/home
 https://sites.google.com/view/learn-coinbasewall/home
 https://sites.google.com/view/learn-exodus
 https://sites.google.com/view/learn-exodus/home
-https://sites.google.com/view/learn-extension-en/home
 https://sites.google.com/view/learn-home-base/home
 https://sites.google.com/view/learn-koinbase-extion
 https://sites.google.com/view/learn-koinbase-walet
@@ -5675,7 +5674,6 @@ https://sites.google.com/view/metamsk-chrom-hube/home
 https://sites.google.com/view/metamsk-crome-exts/home
 https://sites.google.com/view/metamsk-crypto-in/home
 https://sites.google.com/view/metamsk-extensio/home
-https://sites.google.com/view/metamsk-extension-/home
 https://sites.google.com/view/metamsk-extension/home
 https://sites.google.com/view/metamsk-extensions/home
 https://sites.google.com/view/metamsk-extenson-help/home
@@ -6702,7 +6700,6 @@ https://sites.google.com/view/started-coinbse-chrom/home
 https://sites.google.com/view/started-metamask-en
 https://sites.google.com/view/started-metamask-en/home
 https://sites.google.com/view/started-metamaske/home
-https://sites.google.com/view/started-metamsk-ext/home
 https://sites.google.com/view/started-metamsk/home
 https://sites.google.com/view/started-metamskext-en/home
 https://sites.google.com/view/started-metamskyu/home
@@ -7197,7 +7194,6 @@ https://sites.google.com/view/web-exodushome/home
 https://sites.google.com/view/web-exoduslive/home
 https://sites.google.com/view/web-ext-metmask/home
 https://sites.google.com/view/web-extension-en/home
-https://sites.google.com/view/web-extension-metmask/home
 https://sites.google.com/view/web-extensions
 https://sites.google.com/view/web-extensions/home
 https://sites.google.com/view/web-extn-us/home
