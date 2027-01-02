@@ -13127,7 +13127,6 @@ lagoonfinance.casa
 lbank-v2.casa
 lbank-v4.casa
 lbank-v5.casa
-lighter.casa
 midnigthnetwork.casa
 mny-v2.casa
 nft-og.casa
@@ -17112,7 +17111,6 @@ web-metamask-extension.builder.cloud
 web-phantom-extensions.builder.cloud
 web-rabby-extension.builder.cloud
 webstart-rabbyapps.builder.cloud
-bulktrade.cloud
 callconnect.cloud
 claudes.chainmail.cloud
 revenue.chainmail.cloud
@@ -17248,7 +17246,6 @@ ledger-com-starts.cloud
 ledger-com-us.cloud
 ledger-com-wallet.cloud
 lidofi.cloud
-lighterxyz.cloud
 lightli.cloud
 linera.cloud
 loopscale.cloud
