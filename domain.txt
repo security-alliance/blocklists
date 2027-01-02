@@ -108698,7 +108698,6 @@ sca.airdropsalert.xyz
 airdropsonline.xyz
 airdropstonkfun.xyz
 airdropusdt.xyz
-metis.airdrpalert.xyz
 sym.airdrpsalerts.xyz
 airfill.xyz
 magma.airsdropsalerts.xyz
