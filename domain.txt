@@ -10131,7 +10131,6 @@ vvvvw-lladgar-app.app
 vvvvw-lladgar-live.app
 wallet-account.app
 wallet-bitget.app
-wallet-cards.app
 wallet-connectweb.app
 wallet-id.app
 wallet-ledger.app

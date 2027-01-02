@@ -10131,7 +10131,6 @@
 ||vvvvw-lladgar-live.app^$all
 ||wallet-account.app^$all
 ||wallet-bitget.app^$all
-||wallet-cards.app^$all
 ||wallet-connectweb.app^$all
 ||wallet-id.app^$all
 ||wallet-ledger.app^$all
