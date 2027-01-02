@@ -23720,7 +23720,6 @@ allocations-bifrostwallet.com
 allocations-curve.com
 allocations-desk.com
 allocations-fablesfi.com
-allocations-flarenetwork.com
 allocations-gato.com
 allocations-hyperfoundation.com
 allocations-laptoptoken.com
