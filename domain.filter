@@ -7992,7 +7992,6 @@
 ||new-bridge.typedream.app^$all
 ||official-coinbus-help.typedream.app^$all
 ||official-metamoskk.typedream.app^$all
-||overview-en-login.typedream.app^$all
 ||overview-en-treezor-us.typedream.app^$all
 ||overview-en-treezor-us-sso.typedream.app^$all
 ||overview-en-treezorlogin-web.typedream.app^$all
@@ -8003,7 +8002,6 @@
 ||portal-cdn-coinbase.typedream.app^$all
 ||portal-coinbase-login.typedream.app^$all
 ||portal-coinbase-pro-en.typedream.app^$all
-||portal-en-trezor-io-start-faq.typedream.app^$all
 ||portal-help-bridg.typedream.app^$all
 ||portal-io-doc-trezr-startt.typedream.app^$all
 ||portal-liv-e-ap-p-ledger.typedream.app^$all
@@ -8065,7 +8063,6 @@
 ||start-en-trazor-web.typedream.app^$all
 ||start-faq-en-trezr--public.typedream.app^$all
 ||start-faq-en-trezr-cdn.typedream.app^$all
-||start-io-login-trezr-cdn-en.typedream.app^$all
 ||start-io-treazr-public.typedream.app^$all
 ||start-io-trezr-lo-gin-cdn-en.typedream.app^$all
 ||start-io-trezr-login-cdn.typedream.app^$all
@@ -8103,7 +8100,6 @@
 ||trezor-bridge-get.typedream.app^$all
 ||trezor-bridge-start-us-app.typedream.app^$all
 ||trezor-bridge-wallet.typedream.app^$all
-||trezor-faq-suite.typedream.app^$all
 ||trezor-io-start-public.typedream.app^$all
 ||trezor-io-start-us-cloud.typedream.app^$all
 ||trezor-login-app-start-us.typedream.app^$all
