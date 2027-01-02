@@ -7974,7 +7974,6 @@ log_coinsquare__secure-support.typedream.app
 log_coinsquare_secure.typedream.app
 login-manage-trezoor-en.typedream.app
 login-trezor-cdn-sso-us.typedream.app
-login-trezor-io-start-faq.typedream.app
 loginrobin-hood-com.typedream.app
 manage-io-start-trezer-app.typedream.app
 manage-trezoor-en-io.typedream.app
