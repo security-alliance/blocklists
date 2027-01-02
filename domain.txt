@@ -92618,7 +92618,6 @@ rewards-sidekick.network
 rewards-ssv.network
 robinhr.network
 security-realio.network
-send-usdc.network
 snapshot-flare.network
 solanafinder.network
 soltoken.network
