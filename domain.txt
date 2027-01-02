@@ -51236,6 +51236,7 @@ zerion-lottery.com
 zerionoht.com
 zerionpro.com
 zeriontvm.com
+zeriontzj.com
 zerionueb.com
 zerionwallet.com
 ru.zerkalo-kra.com
@@ -92544,6 +92545,7 @@ flacr.network
 flaer.network
 flare-eco.network
 flare-rewards.network
+flareapp.network
 flaredirect.network
 flaredrops.network
 flarestaking.network
