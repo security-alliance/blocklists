@@ -4275,6 +4275,7 @@ https://sites.google.com/view/getting-coinextension/home
 https://sites.google.com/view/getting-metamask-sso/home
 https://sites.google.com/view/getting-metmask/home
 https://sites.google.com/view/getting-startdwallet/home
+https://sites.google.com/view/getting-started-metamask/home
 https://sites.google.com/view/getting-started-metamsk/home
 https://sites.google.com/view/getting-web-exodus
 https://sites.google.com/view/getting-web-exodus/home
@@ -6015,6 +6016,7 @@ https://sites.google.com/view/official-web-metmsk/home
 https://sites.google.com/view/official-web3-wallet
 https://sites.google.com/view/official-web3-wallet/home
 https://sites.google.com/view/officialcoinbpro-en/home
+https://sites.google.com/view/officialdesk-metamsk/home
 https://sites.google.com/view/officialkrakendigitalassetexch/home
 https://sites.google.com/view/officiallivechat-krakenexchang
 https://sites.google.com/view/officiallivechat-krakenexchang/home
