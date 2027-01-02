@@ -24450,6 +24450,7 @@ aveembeddedkline.com
 avennipro.com
 aventrixfy.com
 avianwallet.com
+coinbase.aw-windblocker.com
 award-zoobit.com
 awgtm.com
 aws-ec2-amazon.com
@@ -30007,6 +30008,7 @@ deficoinme.com
 deficoinpor.com
 defiinspector.com
 defil1ama.com
+defilinlama.com
 defillama-login.com
 defillamaa.com
 defipulsex.com
@@ -37248,6 +37250,7 @@ ndiewh.com
 near-archive.com
 near-casinos.com
 near-shop-a53s.com
+app.mynearwallet.com.near-win.com
 nearcunm.com
 nearextrades.com
 nearprotocol-korea.com
@@ -37304,6 +37307,7 @@ netamask.com
 netbet-casino2026.com
 netbets-romania.com
 netdigitalcorp.com
+api.coinbase.netflixweb.com
 netlfjs.com
 netnet-capital.com
 netnet-crates.com
@@ -51454,6 +51458,7 @@ basisex.cyou
 bcbbs-vip.cyou
 bitget-web3.cyou
 bnevent.cyou
+boredapeyachtclub.cyou
 bozei.cyou
 btcc-ex.cyou
 btccex.cyou
@@ -71659,6 +71664,7 @@ redstone-familyprop.pages.dev
 reg-enterelysium.pages.dev
 reg-uxlinkio.pages.dev
 regent-ledger-jzg.pages.dev
+regergergrteht.pages.dev
 register-bunnie-sol-xyz.pages.dev
 register-cashcat.pages.dev
 register-okxpoll-22.pages.dev
@@ -96175,6 +96181,7 @@ web3authentication.org
 web3authuserverification.org
 rabby.web3chess.org
 web3cta.org
+web3cybersecurity.org
 web3intuit.org
 web3userauthenticate.org
 webmixer.org
@@ -98372,6 +98379,7 @@ aicryptofxtrading.sbs
 aimates.sbs
 airdop.sbs
 airdrop-live.sbs
+ip.airdropsalert.sbs
 rise.airdropsalert.sbs
 sym.airdropsalert.sbs
 cardano.airdropsalerts.sbs
@@ -101191,6 +101199,7 @@ identity-metamask-home.square.site
 io-en-trezo.square.site
 io-metamsk-chrome-ext.square.site
 itrst-captl-access.square.site
+kiln-it.square.site
 learn-coiinsquare-cloud.square.site
 ledegrcom-live.square.site
 ledger-deskto-support.square.site
@@ -102788,6 +102797,7 @@ backpackapp.tech
 bandican.tech
 betparibu.tech
 catapulto.tech
+chainlink.tech
 claim-loopring.tech
 claim-lrctoken.tech
 claimera.tech
