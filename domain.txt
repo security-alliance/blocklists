@@ -31416,6 +31416,7 @@ evercrestmining.com
 d3691308f2a4c2f6983f2880d32e29c84.everest-hcg.com
 everglidelogistic.com
 evergreen-ledger.com
+everguardchain.com
 everlightmfg.com
 everstakepolicy.com
 evertrust-groups.com
@@ -74578,6 +74579,7 @@ eu.govrenance-standardreserve.workers.dev
 lucky-poetry-4fd0.graig322.workers.dev
 eu.grvt-rewards.workers.dev
 cold-cbase-70fe.gunnerwade36532.workers.dev
+ex04-u6w9-h61p.gunnerwade36532.workers.dev
 m67a-w417-h61p.gunnerwade36532.workers.dev
 m67a-w4i7-h61p.gunnerwade36532.workers.dev
 app-17eed758.hans-richard-fluegel.workers.dev
