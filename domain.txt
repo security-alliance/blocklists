@@ -9216,11 +9216,9 @@ open-agent-phi.vercel.app
 open-treasury.vercel.app
 openedsea.vercel.app
 opensea-blockchain-one.vercel.app
-opensea-login.vercel.app
 opensea-marketplace.vercel.app
 opensea-nft-boxed-0097.vercel.app
 opensea-nftclaim307.vercel.app
-opensea-vipdrop530.vercel.app
 openseaclaim-nftpro.vercel.app
 openseafree-mint37.vercel.app
 openseafreegiveaway.vercel.app
